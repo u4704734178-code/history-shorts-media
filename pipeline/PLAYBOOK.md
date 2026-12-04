@@ -1,0 +1,32 @@
+# Daily History Short — Playbook
+
+Channel: English-language history YouTube Shorts (9:16, 1080x1920, 30 fps, ~45–60 s).
+Owner speaks Italian: every message to the owner is in **Italian**.
+Publish slot: **18:00 Europe/Rome**, only after the owner says OK in chat.
+
+## Files
+- `pipeline/render.py` — engine: background, fonts (Anton + Cardo), text helpers (`timg`, `block`, `pop`, `rise`, `wobble`), stick-figure dancer (`figure`), props, per-scene ffmpeg render.
+- `pipeline/ep_2026_12_04_dancing_plague.py` — example episode: scene functions + `CUTS` timed to narration. Copy it to `ep_YYYY_MM_DD_slug.py` for a new episode.
+- `pipeline/music_2026_12_04.py` — procedural score (drone, frame drum at 108 bpm, pipe tune, booms). Copy and re-time to the new cuts. Usage: `python3 music_X.py out.wav`.
+- `pipeline/log.json` — every published episode (date, slug, topic, title, video_id, hook, format notes). Never repeat a topic.
+- `pipeline/analytics.md` — running notes on what performs.
+- `videos/` — final mp4s; the raw URL is what Windsor uploads from.
+
+## Daily steps
+1. **Metrics.** Windsor.ai for Social Media, connector `youtube`, account `153665`. Call `get_fields` first, then `get_data` for every video (views, watch time / average view duration or percentage, likes, comments, subscribers gained — use the field ids get_fields gives). Append findings to `analytics.md`: which hooks, topics, lengths and visual formats win. With fewer than ~5 videos, say the data is too thin and rely on judgment.
+2. **Topic.** A surprising, true, lesser-known history story with a strong 2-second hook, not already in `log.json`. Favour what the analytics say works. Vary era and region.
+3. **Research.** WebSearch 2–4 reputable sources. Hedge anything disputed ("reportedly", "as many as"). No invented quotes or figures.
+4. **Script.** 110–140 words of English narration, 7–9 beats, hook first, payoff/twist, end with "Follow for a forgotten story, every day." Write numbers as words for the voice ("fifteen eighteen").
+5. **Voice.** Speko `audio.synthesize`: `{"text": ..., "intent": {"language": "en-US", "optimizeFor": "accuracy"}, "voice": "English_expressive_narrator", "model": "speech-2.8-hd", "constraints": {"allowedProviders": {"tts": ["minimax"]}}}`. The wav is saved locally (path in the result). Then `audio.transcribe` on the download URL with `word_timestamps: true` (+ keywords for names). Also `ffmpeg -af silencedetect=noise=-38dB:d=0.35` for pauses. Credit check: `credits.balance.get` (~$0.08 per video); if under $0.50, tell the owner.
+6. **Visuals.** New episode file. Put scene cuts in narration pauses, make each on-screen text land on its spoken word. Keep the house style (dark parchment, cream/gold/red, Anton + Cardo, gold frame) but **change the visual devices every day** (maps drawn with shapes, timelines, counters, silhouettes of objects, split cards, before/after…) — YouTube demonetises template-identical "inauthentic" channels. Safe area: text between y≈280 and y≈1500, centre x=520, max width ~800 px. Render stills of the busiest moments, look at them, fix overlaps, then render scenes (`xargs -P2`), concat with `-c copy`.
+7. **Mix.** Voice + ducked music, YouTube loudness:
+   ```
+   ffmpeg -i narration.wav -i music.wav -filter_complex "[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,highpass=f=80,acompressor=threshold=0.1:ratio=3:attack=5:release=120,apad=whole_dur=DUR,asplit=2[v][key];[1:a]volume=0.55[m];[m][key]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350:makeup=1[md];[v][md]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11[out]" -map "[out]" -ar 48000 -t DUR mix.wav
+   ffmpeg -i video_only.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart final.mp4
+   ```
+8. **Host.** Copy to `videos/YYYY-MM-DD-slug.mp4`, commit, push to `main`.
+9. **Upload private.** Windsor `execute_action` `upload_video` on account `153665`: `video_url` = `https://raw.githubusercontent.com/u4704734178-code/history-shorts-media/main/videos/<file>`, title (≤100 chars, ends with `#history #shorts`), description with hashtags, 6–8 tags, `category_id` "27", `made_for_kids` false, `privacy_status` "private", **no publish_at**.
+10. **Ask the owner (Italian).** Send the mp4 with SendUserFile, plus topic, title, YouTube link, one line on what the analytics suggested. Ask: "Rispondi ok per pubblicarlo alle 18:00." Only after an explicit OK: `update_video_details` with `publish_at` = today 18:00 Europe/Rome (e.g. `2026-12-05T18:00:00+01:00`; mind summer time). If the OK comes after 18:00, publish at the next 18:00 or ask.
+11. **Log.** Add the entry to `log.json`, commit, push.
+
+Never make a video public without the owner's OK in that session.
