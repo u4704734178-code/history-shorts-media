@@ -18,3 +18,6 @@
 - Judgment call (data still too thin): kept the number-led shock hook ("In 897, a pope put a corpse on trial"), switched era/region/theme (medieval Rome, church politics/macabre vs. 1919 US industrial disaster), shorter cut: 49.3 s.
 - Upload also blocked (Windsor YouTube upload capacity used up). Episode logged as upload_pending.
 - Retry after the owner's reply succeeded: uploaded as private, video_id I78G7oDEZtY (upload capacity was available again before the 09:00 reset).
+
+## 2026-12-05 (owner, 20:25)
+- Owner asked for a one-day niche test: on 2026-12-06 both videos are animal fun facts (see PLAYBOOK overrides). The weekly review should compare animals vs history views/retention, keeping in mind it is 2 videos vs many and the channel's audience so far is history.

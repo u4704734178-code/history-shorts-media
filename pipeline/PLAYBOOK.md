@@ -31,3 +31,11 @@ Two videos a day. Publish slots: **18:00** and **23:00 Europe/Rome** (noon and 5
 12. **Log.** Set the entry's `status` to "scheduled" and `published_at`, commit, push (re-pull first: the other run may have pushed).
 
 Never make a video public without the owner's OK in that session.
+
+## Owner overrides (dated) — check before step 2
+- **2026-12-06, both slots (18:00 and 23:00): ANIMAL FUN FACTS test**, asked by the owner to see how many views the niche gets.
+  - Topic: one surprising, true animal fact per video (behaviour, biology, record-breaking ability). The two videos must cover different animals and different kinds of fact. Accuracy rules unchanged: check 2–4 reputable sources (zoology/natural-history bodies, peer-reviewed or major science outlets), hedge anything uncertain.
+  - Keep the house look, voice, length and on-screen-text sync; draw the animal with simple shapes or silhouettes (no copied artwork or characters).
+  - Swap the history CTA for: "Follow for a fact that sounds made up, every day." Hashtags/tags: #animals #animalfacts #nature #shorts (no #history).
+  - In log.json add `"niche": "animals"` (history episodes count as `"niche": "history"`) so the weekly review can compare them.
+  - From 2026-12-07 go back to history unless the owner says otherwise.
