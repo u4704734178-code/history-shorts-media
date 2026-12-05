@@ -12,5 +12,25 @@
     "published_at": "2026-12-04T18:00:00+01:00",
     "slot": "18:00",
     "status": "scheduled"
+  },
+  {
+    "date": "2026-12-05",
+    "slug": "molasses-flood-1919",
+    "topic": "Great Molasses Flood of 1919, Boston",
+    "title": "A wave of molasses killed 21 people in Boston 🌊 #history #shorts",
+    "video_id": "Aeh-90Q1Q8k",
+    "duration_s": 59.2,
+    "hook": "In nineteen nineteen, a wave of molasses killed twenty-one people in Boston.",
+    "format": "dripping title, tear-off calendar page, tank with height ruler + gallon counter, leaks painted over by a brush, clock face to 12:30 with burst flash/shake, travelling wave with height bracket, speedometer to 35 mph, collapsing buildings + buckled elevated railway, thermometer + trapped figures and horse, icon tallies (21 / ~150), verdict cards with strike-through, sun + scent lines",
+    "voice": "minimax English_expressive_narrator",
+    "music": "pad + ticking clock + burst boom + rumble + heartbeat + bells",
+    "sources": [
+      "britannica.com/topic/Great-Molasses-Flood",
+      "npr.org 2019-01-15 molasses tsunami",
+      "history.com great-molasses-flood-science",
+      "smithsonianmag.com why-boston-molasses-disaster-was-so-deadly"
+    ],
+    "slot": "18:00",
+    "status": "private"
   }
 ]

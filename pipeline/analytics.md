@@ -6,3 +6,9 @@
 
 ## 2026-12-05
 - Owner decision: two videos a day from today, 18:00 and 23:00 Europe/Rome. The weekly review should compare the two slots.
+
+## 2026-12-05 (18:00 run)
+- Windsor youtube, account 153665. Analytics report (views, avg view %, likes, subs per video, last 7 days) returned **0 rows**: YouTube Analytics lags ~24-48 h, so the 1518 video (public since 2026-12-04 18:00) has no analytics rows yet.
+- Data API lifetime counts for f34RlKZeXeI (Dancing Plague 1518): **252 views, 8 likes** (~3.2% like/view) in ~19 h. Channel: 1 subscriber.
+- One video only: data too thin to rank hooks/topics/lengths. Judgment call: keep the number-led, shock-first hook ("In 1919, a wave of molasses killed 21 people") that seems to have worked, and switch era/region (USA, 20th c.) and visual devices.
+- Today's 18:00: Great Molasses Flood (59.2 s, a bit longer than 52 s). Compare retention vs 1518 once analytics land.
