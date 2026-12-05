@@ -17,3 +17,4 @@
 - Windsor youtube get_data failed: **Windsor's daily YouTube API quota used up** (resets midnight Pacific = 09:00 Rome). No new metrics this run.
 - Judgment call (data still too thin): kept the number-led shock hook ("In 897, a pope put a corpse on trial"), switched era/region/theme (medieval Rome, church politics/macabre vs. 1919 US industrial disaster), shorter cut: 49.3 s.
 - Upload also blocked (Windsor YouTube upload capacity used up). Episode logged as upload_pending.
+- Retry after the owner's reply succeeded: uploaded as private, video_id I78G7oDEZtY (upload capacity was available again before the 09:00 reset).
