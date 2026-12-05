@@ -2,7 +2,7 @@
 
 Channel: English-language history YouTube Shorts (9:16, 1080x1920, 30 fps, ~45–60 s).
 Owner speaks Italian: every message to the owner is in **Italian**.
-Publish slot: **18:00 Europe/Rome**, only after the owner says OK in chat.
+Two videos a day. Publish slots: **18:00** and **23:00 Europe/Rome** (noon and 5 pm New York). Each scheduled run says which slot it fills. A video goes public only after the owner says OK in that run's chat.
 
 ## Files
 - `pipeline/render.py` — engine: background, fonts (Anton + Cardo), text helpers (`timg`, `block`, `pop`, `rise`, `wobble`), stick-figure dancer (`figure`), props, per-scene ffmpeg render.
@@ -14,7 +14,7 @@ Publish slot: **18:00 Europe/Rome**, only after the owner says OK in chat.
 
 ## Daily steps
 1. **Metrics.** Windsor.ai for Social Media, connector `youtube`, account `153665`. Call `get_fields` first, then `get_data` for every video (views, watch time / average view duration or percentage, likes, comments, subscribers gained — use the field ids get_fields gives). Append findings to `analytics.md`: which hooks, topics, lengths and visual formats win. With fewer than ~5 videos, say the data is too thin and rely on judgment.
-2. **Topic.** A surprising, true, lesser-known history story with a strong 2-second hook, not already in `log.json`. Favour what the analytics say works. Vary era and region.
+2. **Topic.** A surprising, true, lesser-known history story with a strong 2-second hook, not already in `log.json`. Favour what the analytics say works. Vary era and region, and do not repeat the theme of the other slot's video of the same day.
 3. **Research.** WebSearch 2–4 reputable sources. Hedge anything disputed ("reportedly", "as many as"). No invented quotes or figures.
 4. **Script.** 110–140 words of English narration, 7–9 beats, hook first, payoff/twist, end with "Follow for a forgotten story, every day." Write numbers as words for the voice ("fifteen eighteen").
 5. **Voice.** Speko `audio.synthesize`: `{"text": ..., "intent": {"language": "en-US", "optimizeFor": "accuracy"}, "voice": "English_expressive_narrator", "model": "speech-2.8-hd", "constraints": {"allowedProviders": {"tts": ["minimax"]}}}`. The wav is saved locally (path in the result). Then `audio.transcribe` on the download URL with `word_timestamps: true` (+ keywords for names). Also `ffmpeg -af silencedetect=noise=-38dB:d=0.35` for pauses. Credit check: `credits.balance.get` (~$0.08 per video); if under $0.50, tell the owner.
@@ -26,7 +26,8 @@ Publish slot: **18:00 Europe/Rome**, only after the owner says OK in chat.
    ```
 8. **Host.** Copy to `videos/YYYY-MM-DD-slug.mp4`, commit, push to `main`.
 9. **Upload private.** Windsor `execute_action` `upload_video` on account `153665`: `video_url` = `https://raw.githubusercontent.com/u4704734178-code/history-shorts-media/main/videos/<file>`, title (≤100 chars, ends with `#history #shorts`), description with hashtags, 6–8 tags, `category_id` "27", `made_for_kids` false, `privacy_status` "private", **no publish_at**.
-10. **Ask the owner (Italian).** Send the mp4 with SendUserFile, plus topic, title, YouTube link, one line on what the analytics suggested. Ask: "Rispondi ok per pubblicarlo alle 18:00." Only after an explicit OK: `update_video_details` with `publish_at` = today 18:00 Europe/Rome (e.g. `2026-12-05T18:00:00+01:00`; mind summer time). If the OK comes after 18:00, publish at the next 18:00 or ask.
-11. **Log.** Add the entry to `log.json`, commit, push.
+10. **Log first.** Right after the upload, add the episode to `log.json` with `slot` ("18:00" or "23:00") and `status` "private", commit and push, so the other daily run never picks the same topic.
+11. **Ask the owner (Italian).** Send the mp4 with SendUserFile, plus topic, title, YouTube link, one line on what the analytics suggested. Ask: "Rispondi ok per pubblicarlo alle <slot>." Only after an explicit OK: `update_video_details` with `publish_at` = today at the run's slot, Europe/Rome (e.g. `2026-12-05T23:00:00+01:00`; mind summer time). If the OK comes after the slot, ask whether to publish at the next free slot.
+12. **Log.** Set the entry's `status` to "scheduled" and `published_at`, commit, push (re-pull first: the other run may have pushed).
 
 Never make a video public without the owner's OK in that session.

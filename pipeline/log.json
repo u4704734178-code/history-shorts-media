@@ -9,6 +9,8 @@
     "hook": "In fifteen eighteen, an entire city could not stop dancing.",
     "format": "stick-figure dancers, day counter, crowd counter to ~400, stage with notes, collapsing figures, two theory cards",
     "voice": "minimax English_expressive_narrator",
-    "published_at": "2026-12-04T18:00:00+01:00"
+    "published_at": "2026-12-04T18:00:00+01:00",
+    "slot": "18:00",
+    "status": "scheduled"
   }
 ]
