@@ -33,5 +33,26 @@
     "slot": "18:00",
     "status": "scheduled",
     "published_at": "2026-12-05T18:00:00+01:00"
+  },
+  {
+    "date": "2026-12-05",
+    "slug": "cadaver-synod-897",
+    "topic": "Cadaver Synod of 897, Rome (Pope Formosus tried as a corpse)",
+    "title": "In 897, a pope put a corpse on trial 💀 #history #shorts",
+    "video_id": null,
+    "duration_s": 49.3,
+    "hook": "In eight ninety-seven, a pope put a corpse on trial.",
+    "format": "skull + slamming gavel, tombstone with nine moon phases, coffin rising from soil cross-section, skeleton robed and enthroned with numbered step labels, deacon + voice bubble, tipping scales + rotated GUILTY stamp, scroll grid crossed out + VOID stamp, blessing hand losing three fingers, river cross-section with sinking body + splash rings, Rome skyline + crowd of heads with '!', portrait medallion behind falling prison bars, 896-897-898 timeline, prohibition sign",
+    "voice": "minimax English_expressive_narrator",
+    "music": "additive organ chords + funeral bell + gavel knocks + stamp thuds + swish/chop + splash + cell-door clang + timpani pulse",
+    "sources": [
+      "britannica.com/topic/Cadaver-Synod",
+      "nationalgeographic.com vatican-dead-pope-on-trial",
+      "daily.jstor.org the-cadaver-synod-putting-a-dead-pope-on-trial"
+    ],
+    "file": "videos/2026-12-05-cadaver-synod-897.mp4",
+    "slot": "23:00",
+    "status": "upload_pending",
+    "note": "Windsor YouTube upload capacity used up on 2026-12-05 (resets midnight PT = 09:00 Rome). Not on YouTube yet."
   }
 ]

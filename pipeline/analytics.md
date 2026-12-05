@@ -12,3 +12,8 @@
 - Data API lifetime counts for f34RlKZeXeI (Dancing Plague 1518): **252 views, 8 likes** (~3.2% like/view) in ~19 h. Channel: 1 subscriber.
 - One video only: data too thin to rank hooks/topics/lengths. Judgment call: keep the number-led, shock-first hook ("In 1919, a wave of molasses killed 21 people") that seems to have worked, and switch era/region (USA, 20th c.) and visual devices.
 - Today's 18:00: Great Molasses Flood (59.2 s, a bit longer than 52 s). Compare retention vs 1518 once analytics land.
+
+## 2026-12-05 (23:00 run)
+- Windsor youtube get_data failed: **Windsor's daily YouTube API quota used up** (resets midnight Pacific = 09:00 Rome). No new metrics this run.
+- Judgment call (data still too thin): kept the number-led shock hook ("In 897, a pope put a corpse on trial"), switched era/region/theme (medieval Rome, church politics/macabre vs. 1919 US industrial disaster), shorter cut: 49.3 s.
+- Upload also blocked (Windsor YouTube upload capacity used up). Episode logged as upload_pending.
