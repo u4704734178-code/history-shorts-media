@@ -21,3 +21,9 @@
 
 ## 2026-12-05 (owner, 20:25)
 - Owner asked for a one-day niche test: on 2026-12-06 both videos are animal fun facts (see PLAYBOOK overrides). The weekly review should compare animals vs history views/retention, keeping in mind it is 2 videos vs many and the channel's audience so far is history.
+
+## 2026-12-06 (18:00 run)
+- Windsor youtube, account 153665. Analytics report (views, engaged views, avg view %, likes, subs per video, 2026-12-01..06) still returns **0 rows** (YouTube Analytics lag).
+- Data API lifetime counts at ~12:30 Rome: Dancing Plague 1518 **273 views / 8 likes** (~44 h); Cadaver Synod 897 **202 views / 6 likes** in ~8 h (published by hand at 04:13); Molasses Flood 1919 **11 views / 1 like** in ~19 h. Channel: 2 subscribers.
+- Read: the two weird, shock-first "unbelievable act" hooks (dancing city, corpse on trial) take off; the disaster/number hook (molasses, 21 dead) stalled. Possibly the Shorts feed simply didn't test molasses widely; with 3 videos this is a hint, not a rule. Leaning: absurd-but-true premise in the first line beats a death-toll hook.
+- Today's 18:00 (animal day): Project Pigeon, hook "America funded a missile steered by pigeons" (absurd-premise hook, per the above). 55.6 s.
