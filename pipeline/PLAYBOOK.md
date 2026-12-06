@@ -39,3 +39,7 @@ Never make a video public without the owner's OK in that session.
   - Swap the history CTA for: "Follow for a fact that sounds made up, every day." Hashtags/tags: #animals #animalfacts #nature #shorts (no #history).
   - In log.json add `"niche": "animals"` (history episodes count as `"niche": "history"`) so the weekly review can compare them.
   - From 2026-12-07 go back to history unless the owner says otherwise.
+
+## Owner directives (read every run)
+- **Slots never move.** Every new video goes to its own slot, 18:00 or 23:00 Europe/Rome, even when an earlier video was late or published by hand at another time.
+- **Theme of the day — 2026-12-06: ANIMALS.** Both of today's videos (18:00 and 23:00) must be true history stories centred on animals. Keep them different from each other: another animal, era and region. The owner sets daily themes: when the owner names one, write it here with the date and follow it on that day.

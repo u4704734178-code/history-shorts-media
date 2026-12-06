@@ -52,6 +52,8 @@
     ],
     "file": "videos/2026-12-05-cadaver-synod-897.mp4",
     "slot": "23:00",
-    "status": "private"
+    "status": "published",
+    "published_at": "2026-12-06T04:13:00+01:00",
+    "note": "23:00 slot missed (Windsor quota). Owner published it manually in YouTube Studio on 2026-12-06 around this time."
   }
 ]
