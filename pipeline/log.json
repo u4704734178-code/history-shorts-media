@@ -82,5 +82,28 @@
     "niche": "animals",
     "note": "Animal theme day: chosen to satisfy both the 'animal fun facts' override and the 'history stories centred on animals' directive (true history story built on an animal ability).",
     "published_at": "2026-12-06T18:00:00+01:00"
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "greenland-shark",
+    "topic": "Greenland shark longevity: eye-lens radiocarbon dating puts the largest female at ~392 +/- 120 years (Nielsen et al. 2016)",
+    "title": "Some sharks alive today may be older than the USA 🦈 #animals #shorts",
+    "video_id": null,
+    "duration_s": 50.4,
+    "hook": "There may be sharks alive today that were born before the United States existed.",
+    "format": "shape-drawn Greenland shark, faint year odometer rolling 2026->1776, shape-drawn North Atlantic/Arctic map with dotted range + ice floes, X-ray skeleton with magnifier sweeping the cartilage spine, eye cross-section with glowing lens core + C-14 tag, onion-layer lens growing outward + padlock, 5 m measuring tape with human silhouette, age odometer drums to 392 + 272-512 error bar, horizontal lifespan bar chart (human/bowhead/shark with hatched uncertainty), fact strip (ruler <1 cm, walker outpacing shark, cake ~150)",
+    "voice": "minimax English_expressive_narrator",
+    "music": "D-minor cold drone + celesta pulse 66 bpm + whale-like glides + bubbles + ice-crack hits + odometer clicks + lock click, ends on D major",
+    "sources": [
+      "pubmed.ncbi.nlm.nih.gov/27516602 (Nielsen et al., Science 2016)",
+      "oceanservice.noaa.gov/facts/greenland-shark.html",
+      "vims.edu/newsandevents/topstories/2016/greenland_sharks.php",
+      "sciencenews.org study-ranks-greenland-shark-longest-lived-vertebrate"
+    ],
+    "file": "videos/2026-12-06-greenland-shark.mp4",
+    "slot": "23:00",
+    "status": "upload_pending",
+    "niche": "animals",
+    "note": "Animal fun-facts override day: different animal (shark vs pigeon), different kind of fact (lifespan/biology vs trained behaviour), region Arctic/North Atlantic vs USA. Upload blocked at ~19:25 Rome: Windsor daily YouTube upload capacity used up (resets 09:00 Rome)."
   }
 ]
