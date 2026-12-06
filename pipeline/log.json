@@ -104,6 +104,7 @@
     "slot": "23:00",
     "status": "upload_pending",
     "niche": "animals",
-    "note": "Animal fun-facts override day: different animal (shark vs pigeon), different kind of fact (lifespan/biology vs trained behaviour), region Arctic/North Atlantic vs USA. Upload blocked at ~19:25 Rome: Windsor daily YouTube upload capacity used up (resets 09:00 Rome)."
+    "note": "Animal fun-facts override day: different animal (shark vs pigeon), different kind of fact (lifespan/biology vs trained behaviour), region Arctic/North Atlantic vs USA. Upload blocked at ~19:25 Rome: Windsor daily YouTube upload capacity used up (resets 09:00 Rome).",
+    "owner_ok": "2026-12-06 ~19:30 Rome: owner said ok to publish at 23:00 (upload still blocked at that time)"
   }
 ]
