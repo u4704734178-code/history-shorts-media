@@ -78,8 +78,9 @@
     ],
     "file": "videos/2026-12-06-pigeon-missile-1943.mp4",
     "slot": "18:00",
-    "status": "private",
+    "status": "scheduled",
     "niche": "animals",
-    "note": "Animal theme day: chosen to satisfy both the 'animal fun facts' override and the 'history stories centred on animals' directive (true history story built on an animal ability)."
+    "note": "Animal theme day: chosen to satisfy both the 'animal fun facts' override and the 'history stories centred on animals' directive (true history story built on an animal ability).",
+    "published_at": "2026-12-06T18:00:00+01:00"
   }
 ]
