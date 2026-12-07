@@ -34,12 +34,20 @@ Two videos a day. Publish slots: **18:00** and **23:00 Europe/Rome** (noon and 5
 Never make a video public without the owner's OK in that session.
 
 ## Owner overrides (dated) — check before step 2
+- **From 2026-12-07, 23:00 slot, onward (permanent until the owner says otherwise): the channel becomes ANIMAL FACTS — no history.** Owner, 2026-12-07 ~13:05 Rome: the videos should be only about animals and their peculiarities, simpler, to reach a wider audience. This replaces every "history" instruction below (step 2, step 4 CTA, titles, tags).
+  - Topic: one surprising, true animal peculiarity per video (an ability, a body feature, a behaviour, a record). Not a history story: no wars, inventions, famous people or historical events, and dates/years only if the fact truly needs them.
+  - Simple and broad: plain everyday English, short sentences, one main fact explained clearly and then 2–3 surprising details or a twist about the same animal. Prefer animals people know or can picture (octopus, cat, crow, elephant, mantis shrimp…), and mix animal groups across videos (mammals, birds, fish, insects, reptiles, ocean life). The two videos of the same day must be different animals and different kinds of fact. Never repeat an animal already in log.json (done so far: pigeon, Greenland shark).
+  - Accuracy rules unchanged: 2–4 reputable sources (zoology/natural-history bodies, peer-reviewed or major science outlets), hedge anything uncertain, no invented numbers.
+  - Hook: the absurd-but-true one-line premise style that wins on this channel ("This animal can…", "There's a fish that…").
+  - Keep the house look, voice, length (~45–60 s) and on-screen-text sync; draw the animal with simple shapes or silhouettes (no copied artwork or characters), and keep changing the visual devices every day.
+  - CTA: "Follow for a fact that sounds made up, every day." Titles end with `#animals #shorts`; hashtags/tags: #animals #animalfacts #nature #shorts (no #history). `category_id` stays "27", `made_for_kids` false.
+  - In log.json set `"niche": "animals"`.
 - **2026-12-06, both slots (18:00 and 23:00): ANIMAL FUN FACTS test**, asked by the owner to see how many views the niche gets.
   - Topic: one surprising, true animal fact per video (behaviour, biology, record-breaking ability). The two videos must cover different animals and different kinds of fact. Accuracy rules unchanged: check 2–4 reputable sources (zoology/natural-history bodies, peer-reviewed or major science outlets), hedge anything uncertain.
   - Keep the house look, voice, length and on-screen-text sync; draw the animal with simple shapes or silhouettes (no copied artwork or characters).
   - Swap the history CTA for: "Follow for a fact that sounds made up, every day." Hashtags/tags: #animals #animalfacts #nature #shorts (no #history).
   - In log.json add `"niche": "animals"` (history episodes count as `"niche": "history"`) so the weekly review can compare them.
-  - From 2026-12-07 go back to history unless the owner says otherwise.
+  - From 2026-12-07 go back to history unless the owner says otherwise. (Superseded: the owner moved the channel to animal facts from the 2026-12-07 23:00 slot, see above.)
 
 ## Owner directives (read every run)
 - **Slots never move.** Every new video goes to its own slot, 18:00 or 23:00 Europe/Rome, even when an earlier video was late or published by hand at another time.
