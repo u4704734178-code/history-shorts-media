@@ -102,9 +102,10 @@
     ],
     "file": "videos/2026-12-06-greenland-shark.mp4",
     "slot": "23:00",
-    "status": "private",
+    "status": "published",
     "niche": "animals",
-    "note": "Animal fun-facts override day: different animal (shark vs pigeon), different kind of fact (lifespan/biology vs trained behaviour), region Arctic/North Atlantic vs USA. Upload blocked at ~19:25 Rome: Windsor daily YouTube upload capacity used up (resets 09:00 Rome). Retries at ~19:30 and ~20:07 Rome also refused (capacity used up). Needs manual upload in YouTube Studio or a retry after 09:00 Rome. Uploaded as private on 2026-12-07 ~12:15 Rome after the Windsor reset (LiEqo4vApPg). The 23:00 slot of 2026-12-06 was missed; owner to choose a new slot.",
-    "owner_ok": "2026-12-06 ~19:30 Rome: owner said ok to publish at 23:00 (upload still blocked at that time)"
+    "note": "Animal fun-facts override day: different animal (shark vs pigeon), different kind of fact (lifespan/biology vs trained behaviour), region Arctic/North Atlantic vs USA. Upload blocked at ~19:25 Rome: Windsor daily YouTube upload capacity used up (resets 09:00 Rome). Retries at ~19:30 and ~20:07 Rome also refused (capacity used up). Needs manual upload in YouTube Studio or a retry after 09:00 Rome. Uploaded as private on 2026-12-07 ~12:15 Rome after the Windsor reset (LiEqo4vApPg). The 23:00 slot of 2026-12-06 was missed; owner to choose a new slot. Owner asked to publish it right away: made public via Windsor update_video_details at 2026-12-07T12:33:00+01:00 (outside the 23:00 slot; today's 18:00 and 23:00 slots stay for today's videos).",
+    "owner_ok": "2026-12-06 ~19:30 Rome: owner said ok to publish at 23:00 (upload still blocked at that time)",
+    "published_at": "2026-12-07T12:33:00+01:00"
   }
 ]
