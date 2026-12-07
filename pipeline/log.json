@@ -154,9 +154,11 @@
     ],
     "file": "videos/2026-12-07-wombat-cubes.mp4",
     "slot": "23:00",
-    "status": "private",
+    "status": "scheduled",
     "niche": "animals",
     "uploaded_via": "windsor",
-    "note": "First video of the animal-facts-only channel. Different from today's 18:00 (history, Defenestration of Prague 1618). Mammal/body-function fact vs. earlier bird (pigeon, trained behaviour) and fish (Greenland shark, lifespan)."
+    "note": "First video of the animal-facts-only channel. Different from today's 18:00 (history, Defenestration of Prague 1618). Mammal/body-function fact vs. earlier bird (pigeon, trained behaviour) and fish (Greenland shark, lifespan).",
+    "published_at": "2026-12-07T23:00:00+01:00",
+    "owner_ok": "2026-12-07 ~19:30 Rome: owner said ok in the 23:00 run"
   }
 ]
