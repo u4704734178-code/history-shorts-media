@@ -43,3 +43,9 @@
 
 ## 2026-12-07 (owner, ~13:05 Rome)
 - Owner decision: from the 23:00 slot of 2026-12-07 the channel is **animal facts only** (simple, broad audience, no history). The 18:00 history video of 2026-12-07 (Defenestration of Prague) stays scheduled as approved. Reminder for the weekly review: the only animal data so far is the pigeon (28 views in ~19 h) and the shark (public since ~12:33 on 12-07); judge the switch after a few animal-only videos, comparing views and avg view % with the history videos.
+
+## 2026-12-07 (23:00 run)
+- Windsor youtube, account 153665, at ~19:15 Rome. Analytics report (2026-12-01..07) still has a row only for Dancing Plague 1518: 250 views, 81 engaged, 28.1 s avg view duration, 45.3% avg view % (unchanged; Analytics lag).
+- Data API lifetime counts: Dancing Plague 1518 **285 / 8 likes**; Cadaver Synod 897 **216 / 8**; Molasses Flood 1919 **16 / 2**; Project Pigeon (animals) **29 / 2**; **Greenland shark (animals) 47 / 3 in ~6.5 h** since it went public at ~12:33; Defenestration of Prague (18:00 today) **1 / 0** (~1 h). Channel: 2 subscribers.
+- Read: the shark (pure animal fact, absurd-premise hook) is pulling faster than the pigeon did (47 in ~6.5 h vs 28 in ~19 h), still well below the two weird-premise history hooks. Too early to judge the niche switch; the hook style ("This animal can…" absurd-but-true one-liner) is the constant across the winners.
+- Choice: wombat cube poop (mammal, body-function fact; absurd one-line premise "There's an animal that poops cubes"), payoff at ~18-32 s (how: gut bands) and the why + Ig Nobel twist before the CTA. 51.2 s.

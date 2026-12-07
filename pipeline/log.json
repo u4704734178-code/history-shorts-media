@@ -133,5 +133,30 @@
     "uploaded_via": "windsor",
     "published_at": "2026-12-07T18:00:00+01:00",
     "owner_ok": "2026-12-07 ~13:00 Rome: owner said ok in the 18:00 run"
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "wombat-cubes",
+    "topic": "Wombats poop cubes: up to ~100 per night, ~2 cm each; formed in the last part of the intestine (stiff vs stretchy bands, Yang et al. Soft Matter 2021); placed on rocks/logs as scent marks; 2019 Ig Nobel Prize (physics)",
+    "title": "This animal poops cubes. Real cubes. 🟫 #animals #shorts",
+    "video_id": "j8-DPgQWG1c",
+    "duration_s": 51.2,
+    "hook": "There's an animal that poops cubes. Real cubes, with corners.",
+    "format": "isometric shaded cube dropping with squash + corner sparkles, shape-drawn walking wombat with burrow mound, shape-drawn Australia + Tasmania with pulsing south-east range, night sky + moon with 10x10 cube dot-matrix counter to ~100, magnified 0-2 cm ruler with cube, circle-to-square superellipse morph inside a tube ring with '?', X-ray wombat with coiled gut and glowing last stretch, intestine cross-section ring with stiff (solid red) vs stretchy (gold spring) bands, wet blob drying (droplets) and squeezed into a square with flat-side highlights + corner sparkles, 14-day calendar with stamped days + leaf crawling along a winding gut line, rock and log with stacked cubes + scent waves, ball-rolls-off vs cubes-stay test with check/cross, prize medal with laurel and cube emblem, CTA wombat leaving a trail of cubes",
+    "voice": "minimax English_expressive_narrator",
+    "music": "playful F-major oom-pah 120 bpm (plucked bass + marimba plucks + woodblock), plops on cube landings, footsteps, counter ticks, boing on the question, squish sweeps + droplet blips on the squeeze, calendar stamps, prize ding + mini fanfare, ends on F major",
+    "sources": [
+      "pubs.rsc.org/en/content/articlelanding/2021/sm/d0sm01230k (Yang et al., Soft Matter 2021)",
+      "smithsonianmag.com scientists-have-solved-mystery-how-wombats-poop-cubes-180976898",
+      "pbs.org/wgbh/nova/article/wombats-poop-cubes",
+      "theconversation.com why-do-wombats-do-cube-shaped-poo-55975 (80-100 per night, rocks/logs, scent)",
+      "qbios.gatech.edu/node/312 (2019 Ig Nobel Physics)"
+    ],
+    "file": "videos/2026-12-07-wombat-cubes.mp4",
+    "slot": "23:00",
+    "status": "private",
+    "niche": "animals",
+    "uploaded_via": "windsor",
+    "note": "First video of the animal-facts-only channel. Different from today's 18:00 (history, Defenestration of Prague 1618). Mammal/body-function fact vs. earlier bird (pigeon, trained behaviour) and fish (Greenland shark, lifespan)."
   }
 ]
