@@ -128,8 +128,10 @@
     ],
     "file": "videos/2026-12-07-prague-defenestration-1618.mp4",
     "slot": "18:00",
-    "status": "private",
+    "status": "scheduled",
     "niche": "history",
-    "uploaded_via": "windsor"
+    "uploaded_via": "windsor",
+    "published_at": "2026-12-07T18:00:00+01:00",
+    "owner_ok": "2026-12-07 ~13:00 Rome: owner said ok in the 18:00 run"
   }
 ]
