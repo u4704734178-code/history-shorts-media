@@ -34,3 +34,9 @@
 - Cadaver Synod has stalled since this morning (202 -> 207): the Shorts feed seems to give each video one early push; the two weird-premise history hooks got it, molasses did not. Too early to judge the pigeon video.
 - Judgment call: kept the absurd-but-true, one-line premise hook ("There may be sharks alive today that were born before the United States existed"), hedged with "may". Animal override day: Greenland shark lifespan (biology fact) vs. the 18:00 pigeon (trained behaviour, WWII USA). 50.4 s.
 - Upload blocked again: Windsor's daily YouTube upload capacity used up (same as 2026-12-05 23:00). Pattern: the evening upload hits the cap after the midday upload + its schedule/update calls.
+
+## 2026-12-07 (18:00 run)
+- Windsor youtube, account 153665. First Analytics row is in: **Dancing Plague 1518: 250 views, 81 engaged views, 28.1 s avg view duration, 45.3% avg view %, 7 likes, 0 subs** (2026-12-01..07). The other videos still have no Analytics rows (lag).
+- Data API lifetime counts at ~12:35 Rome: Dancing Plague 1518 **284 / 8 likes**; Cadaver Synod 897 **213 / 8**; Molasses Flood 1919 **15 / 2**; Project Pigeon (animals) **28 / 1** after ~19 h; Greenland shark (animals) public since ~12:33 Rome, 0 views. Channel: 2 subscribers.
+- Read: the animal test day under-performed (pigeon 28 views in 19 h vs 200+ for the two weird-premise history hooks). The shark is too new to judge; the weekly review should compare both niches once the shark has had 24 h. Retention on the 1518 video (~45%, ~28 s of 52 s): viewers leave around the middle, so keep the payoff/twist before ~30 s and the beats short.
+- Judgment call: back to history (no override for today), absurd-but-true premise hook ("three men were thrown out of a castle window"), a new era/region (early-modern Bohemia), a twist at ~28 s ("all three survived") and a second payoff ("von Hohenfall") before the stakes ending. 57.3 s.

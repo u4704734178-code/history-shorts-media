@@ -104,8 +104,32 @@
     "slot": "23:00",
     "status": "published",
     "niche": "animals",
-    "note": "Animal fun-facts override day: different animal (shark vs pigeon), different kind of fact (lifespan/biology vs trained behaviour), region Arctic/North Atlantic vs USA. Upload blocked at ~19:25 Rome: Windsor daily YouTube upload capacity used up (resets 09:00 Rome). Retries at ~19:30 and ~20:07 Rome also refused (capacity used up). Needs manual upload in YouTube Studio or a retry after 09:00 Rome. Uploaded as private on 2026-12-07 ~12:15 Rome after the Windsor reset (LiEqo4vApPg). The 23:00 slot of 2026-12-06 was missed; owner to choose a new slot. Owner asked to publish it right away: made public via Windsor update_video_details at 2026-12-07T12:33:00+01:00 (outside the 23:00 slot; today's 18:00 and 23:00 slots stay for today's videos).",
+    "note": "Animal fun-facts override day: different animal (shark vs pigeon), different kind of fact (lifespan/biology vs trained behaviour), region Arctic/North Atlantic vs USA. Upload blocked at ~19:25 Rome: Windsor daily YouTube upload capacity used up (resets 09:00 Rome). Retries at ~19:30 and ~20:07 Rome also refused (capacity used up). Needs manual upload in YouTube Studio or a retry after 09:00 Rome. Uploaded as private on 2026-12-07 ~12:15 Rome after the Windsor reset (LiEqo4vApPg). The 23:00 slot of 2026-12-06 was missed; owner to choose a new slot. Owner asked to publish it right away: made public via Windsor update_video_details at 2026-12-07T12:33:00+01:00 (outside the 23:00 slot; today's 18:00 and 23:00 slots stay for today's videos). On 2026-12-07 at the 18:00 run, Windsor reports it as public (privacy_status public, 0 views at ~12:35 Rome); not scheduled by this pipeline, presumably made public by the owner.",
     "owner_ok": "2026-12-06 ~19:30 Rome: owner said ok to publish at 23:00 (upload still blocked at that time)",
     "published_at": "2026-12-07T12:33:00+01:00"
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "prague-defenestration-1618",
+    "topic": "Second Defenestration of Prague, 23 May 1618 (Slavata, Martinic and secretary Fabricius thrown from Prague Castle, all survived; Fabricius later ennobled 'von Hohenfall'; revolt grew into the Thirty Years' War)",
+    "title": "In 1618, they threw 3 men out of a castle window 🪟 #history #shorts",
+    "video_id": "8SdFsk4A54k",
+    "duration_s": 57.3,
+    "hook": "In sixteen eighteen, three men were thrown out of a castle window... and it helped start a thirty-year war.",
+    "format": "shape-drawn 17th-c. gentlemen (hat, ruff, cloak) flung from an arched castle window, crossed swords + year odometer 1618->1648, Prague skyline silhouette with river bridge, nobles vs crown split with a 'religious freedom' scroll rolling itself shut, castle gate with rising portcullis + marching nobles, three name medallions that tip and drop, wall cross-section with height ruler + live foot counter into the moat (men stand up again), two-version split card (angel wings vs buzzing heap), coat of arms with falling arrow + VON HOHENFALL ribbon, city network map with the war spreading out from Prague, 8,000,000 counter",
+    "voice": "minimax English_expressive_narrator",
+    "music": "D-minor string pad + harpsichord arpeggios 100 bpm + glass tinkle + throw/fall whooshes + landing thuds + sword clash + angel 'aah' choir + manure splat + brass fanfare + accelerating war drums, ends on D major",
+    "sources": [
+      "britannica.com/event/Defenestration-of-Prague-1618",
+      "english.radio.cz/node/8889193 (Radio Prague: ~17 m into the moat)",
+      "origins.osu.edu may-2018-out-window (~70 ft, horse manure)",
+      "worldhistory.org/Thirty_Years'_War (angels vs manure, ~8 million dead)",
+      "en.wikipedia.org/wiki/Filip_Fabricius (von Hohenfall)"
+    ],
+    "file": "videos/2026-12-07-prague-defenestration-1618.mp4",
+    "slot": "18:00",
+    "status": "private",
+    "niche": "history",
+    "uploaded_via": "windsor"
   }
 ]
