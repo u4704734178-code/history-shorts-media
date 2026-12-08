@@ -186,5 +186,28 @@
     "note": "Animal-facts channel. Crustacean/ocean, speed-force record + vision twist; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function). The 23:00 run should pick another group (e.g. insect, bird, reptile) and another kind of fact.",
     "published_at": "2026-12-08T18:00:00+01:00",
     "owner_ok": "2026-12-08 ~12:42 Rome: owner said ok in the 18:00 run"
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "wood-frog-freeze",
+    "topic": "Wood frog freezes solid in winter: up to ~2/3 of body water turns to ice, eyes go white, no breathing or heartbeat; liver floods the body with glucose that works as a cryoprotectant (ice forms outside the cells, not inside); Alaskan wood frogs survived up to ~218 days (~7 months) frozen with minimums near -18 C (Larson & Barnes, J Exp Biol 2014); thaws from the inside out: heart first, then brain, legs last",
+    "title": "This frog freezes solid every winter… and comes back to life 🐸 #animals #shorts",
+    "video_id": null,
+    "duration_s": 52.6,
+    "hook": "This frog freezes solid every winter. In spring, it comes back to life.",
+    "format": "shape-drawn wood frog with dark eye mask sealed in a translucent ice block that cracks and shatters (heart pops out), stylised North America map with the range filling in dot by dot + pulsing Alaska pin, soil cross-section with falling autumn leaves piling over the frog and frost creeping down, frog silhouette as a container filling with ice to the 2/3 line with a 1/3-step ruler, giant eye close-up whose iris frosts white, two-channel vital-signs monitor (breath + heart) that flatlines with NONE tags, icy X-ray frog with a pumping liver spraying sugar cubes to the limbs, magnifier on packed cells with sugar inside and ice crystals growing only in the gaps (ICE AROUND CELLS check / ICE INSIDE CELLS cross), 12-month ring filling Oct->Apr with ~N counter + horizontal thermometer sliding to -18 C (about 0 F), rising spring sun + grass + melting drips, inside-out thaw (warm core expanding through a frosted frog) with numbered HEART/BRAIN/LEGS chips and a restarting heartbeat trace, frog hopping in arcs to a pond with a mate and floating hearts",
+    "voice": "minimax English_expressive_narrator",
+    "music": "B-minor music-box waltz 84 bpm (3/4) over a cold wind bed, ice creaks, cracks + shatter on the hook, heartbeat thumps, leaf rustles, frost shimmer, rising freeze creak, monitor beeps into a flatline and a beat of silence, liver pump thumps + sugar glissando, crystal tings, month ticks + falling thermometer tone; spring turns to B major with birdsong, drips, returning heartbeat, hop boings and frog clucks, ends on B major",
+    "sources": [
+      "home.nps.gov/gaar/learn/nature/wood-frog-page-2.htm (freezes up to ~8 months; ice in body cavity, eyes white; no heartbeat/breathing; liver glucose; thaws inside out: heart, brain, legs last)",
+      "uaf.edu/news/archives/news-archives-2010-2021/alaska-frogs.php (Larson & Barnes, J Exp Biol 2014: up to 218 days frozen, survived -18 C)",
+      "amnh.org/exhibitions/frogs-a-chorus-of-colors/frogs-and-the-ecosystem/frog-antifreeze (survives with 65% of body water frozen)",
+      "pbs.org/wgbh/nova/article/costanzo-cryobiology (ice only outside cells; heart stops; glucose from the liver)"
+    ],
+    "file": "videos/2026-12-08-wood-frog.mp4",
+    "slot": "23:00",
+    "status": "upload_pending",
+    "niche": "animals",
+    "note": "Amphibian, survival/physiology fact; different from today's 18:00 (mantis shrimp: crustacean, speed/force record). Upload blocked at ~19:30 Rome: Windsor plan limit is 1 YouTube upload a day (0 left, resets midnight Pacific = 09:00 Rome). Zapier fallback upload was refused by this session's permission check, so nothing was uploaded. Needs the owner: upload manually in YouTube Studio, or approve a retry."
   }
 ]
