@@ -180,9 +180,11 @@
     ],
     "file": "videos/2026-12-08-mantis-shrimp-punch.mp4",
     "slot": "18:00",
-    "status": "private",
+    "status": "scheduled",
     "niche": "animals",
     "uploaded_via": "windsor",
-    "note": "Animal-facts channel. Crustacean/ocean, speed-force record + vision twist; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function). The 23:00 run should pick another group (e.g. insect, bird, reptile) and another kind of fact."
+    "note": "Animal-facts channel. Crustacean/ocean, speed-force record + vision twist; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function). The 23:00 run should pick another group (e.g. insect, bird, reptile) and another kind of fact.",
+    "published_at": "2026-12-08T18:00:00+01:00",
+    "owner_ok": "2026-12-08 ~12:42 Rome: owner said ok in the 18:00 run"
   }
 ]
