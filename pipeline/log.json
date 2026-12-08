@@ -192,7 +192,7 @@
     "slug": "wood-frog-freeze",
     "topic": "Wood frog freezes solid in winter: up to ~2/3 of body water turns to ice, eyes go white, no breathing or heartbeat; liver floods the body with glucose that works as a cryoprotectant (ice forms outside the cells, not inside); Alaskan wood frogs survived up to ~218 days (~7 months) frozen with minimums near -18 C (Larson & Barnes, J Exp Biol 2014); thaws from the inside out: heart first, then brain, legs last",
     "title": "This frog freezes solid every winter… and comes back to life 🐸 #animals #shorts",
-    "video_id": null,
+    "video_id": "wwo6SFsGpm8",
     "duration_s": 52.6,
     "hook": "This frog freezes solid every winter. In spring, it comes back to life.",
     "format": "shape-drawn wood frog with dark eye mask sealed in a translucent ice block that cracks and shatters (heart pops out), stylised North America map with the range filling in dot by dot + pulsing Alaska pin, soil cross-section with falling autumn leaves piling over the frog and frost creeping down, frog silhouette as a container filling with ice to the 2/3 line with a 1/3-step ruler, giant eye close-up whose iris frosts white, two-channel vital-signs monitor (breath + heart) that flatlines with NONE tags, icy X-ray frog with a pumping liver spraying sugar cubes to the limbs, magnifier on packed cells with sugar inside and ice crystals growing only in the gaps (ICE AROUND CELLS check / ICE INSIDE CELLS cross), 12-month ring filling Oct->Apr with ~N counter + horizontal thermometer sliding to -18 C (about 0 F), rising spring sun + grass + melting drips, inside-out thaw (warm core expanding through a frosted frog) with numbered HEART/BRAIN/LEGS chips and a restarting heartbeat trace, frog hopping in arcs to a pond with a mate and floating hearts",
@@ -206,8 +206,9 @@
     ],
     "file": "videos/2026-12-08-wood-frog.mp4",
     "slot": "23:00",
-    "status": "upload_pending",
+    "status": "private",
     "niche": "animals",
-    "note": "Amphibian, survival/physiology fact; different from today's 18:00 (mantis shrimp: crustacean, speed/force record). Upload blocked at ~19:30 Rome: Windsor plan limit is 1 YouTube upload a day (0 left, resets midnight Pacific = 09:00 Rome). Zapier fallback upload was refused by this session's permission check, so nothing was uploaded. Needs the owner: upload manually in YouTube Studio, or approve a retry."
+    "note": "Amphibian, survival/physiology fact; different from today's 18:00 (mantis shrimp: crustacean, speed/force record). Upload blocked at ~19:30 Rome: Windsor plan limit is 1 YouTube upload a day (0 left, resets midnight Pacific = 09:00 Rome). Zapier fallback upload was refused by this session's permission check, so nothing was uploaded. Needs the owner: upload manually in YouTube Studio, or approve a retry. Owner replied 'ok' at ~19:33 Rome; uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-08T18:33:54Z -> wwo6SFsGpm8.",
+    "uploaded_via": "zapier"
   }
 ]
