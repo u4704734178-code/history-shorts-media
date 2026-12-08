@@ -160,5 +160,29 @@
     "note": "First video of the animal-facts-only channel. Different from today's 18:00 (history, Defenestration of Prague 1618). Mammal/body-function fact vs. earlier bird (pigeon, trained behaviour) and fish (Greenland shark, lifespan).",
     "published_at": "2026-12-07T23:00:00+01:00",
     "owner_ok": "2026-12-07 ~19:30 Rome: owner said ok in the 23:00 run"
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "mantis-shrimp-punch",
+    "topic": "Mantis shrimp punch: club strikes at ~50 mph (14-23 m/s) in under 3 ms, spring-and-latch loaded; cavitation bubbles collapse with heat/light and a second force peak (every strike lands twice); reportedly broke aquarium glass; 12 colour receptors yet worse than humans at colour discrimination (Thoen et al. 2014)",
+    "title": "This animal punches so fast the water boils 🥊 #animals #shorts",
+    "video_id": "deOnbZIqGfg",
+    "duration_s": 50.2,
+    "hook": "This animal punches so fast that the water around its fist boils.",
+    "format": "shape-drawn mantis shrimp with folding club arm + impact flash and boiling bubble column, open-hand outline size comparison, big arm diagram with compressing coil spring and hook latch that flips open, ~50 digital speed readout with speed streaks, cavitation magnifier loupe (water particles pushed aside, bubbles growing then collapsing, sparkle flash, shock ring) with BUBBLES->COLLAPSE->FLASH->HIT AGAIN chip chain, force-time graph with two spikes (club/bubbles), crab shell splitting + aquarium with spider-web glass crack, stalked eye with striped mid-band, 12 vs 3 receptor spectrum bars, A/B colour swatch test with shrimp cross / human check rows",
+    "voice": "minimax English_expressive_narrator",
+    "music": "A-minor fight groove 128 bpm (sub kick, low tom, pulsing filtered saw bass, hats), bubble blips, snap punch hits, spring creak + latch click + whoosh, counter ticks, cavitation shimmer, boom on second hit, shell crack + glass shatter, 12-note rising arpeggio + 3 notes, buzzer/ding on the colour test, ends on A major",
+    "sources": [
+      "newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml (Patek et al., Nature 2004: 14-23 m/s, >100x body weight, tank glass)",
+      "pateklab.biology.duke.edu mechanics-of-movement-mantis-shrimp (springs + latches, cavitation heat/light/sound, two force peaks per strike)",
+      "nationalgeographic.com the-mantis-shrimp-has-the-worlds-fastest-punch (~50 mph, under 3 ms, water 'boils', light flashes)",
+      "news.uq.edu.au 2014-01-24-shrimp-gives-insight-colour-vision (Thoen et al., Science 2014: 12 colour channels, far worse than humans at discrimination)"
+    ],
+    "file": "videos/2026-12-08-mantis-shrimp-punch.mp4",
+    "slot": "18:00",
+    "status": "private",
+    "niche": "animals",
+    "uploaded_via": "windsor",
+    "note": "Animal-facts channel. Crustacean/ocean, speed-force record + vision twist; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function). The 23:00 run should pick another group (e.g. insect, bird, reptile) and another kind of fact."
   }
 ]
