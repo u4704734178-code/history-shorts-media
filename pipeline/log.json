@@ -206,9 +206,11 @@
     ],
     "file": "videos/2026-12-08-wood-frog.mp4",
     "slot": "23:00",
-    "status": "private",
+    "status": "published",
     "niche": "animals",
-    "note": "Amphibian, survival/physiology fact; different from today's 18:00 (mantis shrimp: crustacean, speed/force record). Upload blocked at ~19:30 Rome: Windsor plan limit is 1 YouTube upload a day (0 left, resets midnight Pacific = 09:00 Rome). Zapier fallback upload was refused by this session's permission check, so nothing was uploaded. Needs the owner: upload manually in YouTube Studio, or approve a retry. Owner replied 'ok' at ~19:33 Rome; uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-08T18:33:54Z -> wwo6SFsGpm8.",
-    "uploaded_via": "zapier"
+    "note": "Amphibian, survival/physiology fact; different from today's 18:00 (mantis shrimp: crustacean, speed/force record). Upload blocked at ~19:30 Rome: Windsor plan limit is 1 YouTube upload a day (0 left, resets midnight Pacific = 09:00 Rome). Zapier fallback upload was refused by this session's permission check, so nothing was uploaded. Needs the owner: upload manually in YouTube Studio, or approve a retry. Owner replied 'ok' at ~19:33 Rome; uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-08T18:33:54Z -> wwo6SFsGpm8. 23:00 slot missed by ~45 min (late owner OK). Made public right away via Windsor update_video_details at ~23:45 Rome on the owner's 'pubblica ora'.",
+    "uploaded_via": "zapier",
+    "published_at": "2026-12-08T23:45:00+01:00",
+    "owner_ok": "2026-12-08: owner said ok to publish at 23:00, but the ok arrived after 23:00 (scheduling refused: publish_at in the past); at ~23:44 Rome the owner said 'pubblica ora'"
   }
 ]
