@@ -212,5 +212,29 @@
     "uploaded_via": "zapier",
     "published_at": "2026-12-08T23:45:00+01:00",
     "owner_ok": "2026-12-08: owner said ok to publish at 23:00, but the ok arrived after 23:00 (scheduling refused: publish_at in the past); at ~23:44 Rome the owner said 'pubblica ora'"
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "horned-lizard-blood",
+    "topic": "Horned lizards (Phrynosoma) squirt blood from the eyelids/eye sinuses: restrict blood leaving the head, pressure bursts small vessels near the eyes; jet reportedly up to ~5 ft (1.5 m); blood is distasteful to canids (dogs, coyotes, foxes: head shaking, foaming, lose interest), possibly from a compound linked to their harvester-ant diet (70+ ants a day); little effect on birds; other defences: camouflage, inflating to ~2x size",
+    "title": "This lizard shoots blood out of its eyes 🩸 #animals #shorts",
+    "video_id": "uJshDVytHnM",
+    "duration_s": 57.4,
+    "hook": "This lizard can shoot blood out of its eyes.",
+    "format": "shape-drawn side-view horned lizard (crown of horns, fringe scales, back blotches) with a dotted droplet jet from the eye, field-guide ID card with chips landing on the spoken words over a desert panorama strip (mesas, saguaros, sun) + size bracket, coyote silhouette stalking in with red alarm rings, zoomed X-ray head with two vein tubes, flowing blood dots and a closing clamp (SQUEEZE), pressure gauge with needle sweeping into the red + vessel balloon swelling and popping (BURST), ballistic trajectory plot with a 0-5 ft axis and droplets along the arc, three canid head cards (dog/coyote/fox) with taste meters sliding to YUCK, shaking coyote head with foam bubbles leaving + thought bubble with the lizard crossed out, ant conveyor marching into the lizard with a 0->70+ counter and an ANT VENOM -> ? -> FOUL BLOOD chain, hawk silhouette swooping with a short-falling jet and a cross, camouflage fade into a pebble pattern, puff-up with a ghost outline of normal size and a ~2x SIZE chip",
+    "voice": "minimax English_expressive_narrator",
+    "music": "E-minor desert western 96 bpm (Karplus-Strong plucked guitar arpeggios + twang bass, shaker, woodblock, wind bed), squirts + splats on the jets, drum roll on the coyote, ratchet on the clamp, rising pressure whine into a pop, trajectory whistle, three blech buzzes on the taste cards, head-shake rattles + foam fizz, ant ticks + counter blips, hawk-like glide cries, sand shimmer, inflating whoosh, ends on E major",
+    "sources": [
+      "livescience.com/animals/lizards/short-horned-lizard-the-inflatable-horny-toad-that-squirts-toxic-blood-from-its-eyes (up to 5 ft / 1.5 m; ~8 species; dogs, coyotes, foxes deterred, birds not; restricts blood flow, bursts vessels; inflates to twice normal size)",
+      "popsci.com/environment/why-horned-lizards-squirt-blood-from-eyes (pressure in sinus vessels; harvester-ant diet; 2024 Ichthyology & Herpetology study: blood compound spikes after eating harvester ants; birds like roadrunners still eat them)",
+      "palmdesert.ucr.edu/calnatblog/2023/06/26/why-horned-lizards-command-respect (70 or more ants a day; Sherbrooke: kit fox and bobcat foamed at the mouth, then lost interest)",
+      "tpwd.texas.gov horned lizard facts (blood from the eyelid; harvester ants; camouflage; inflation)"
+    ],
+    "file": "videos/2026-12-09-horned-lizard-blood.mp4",
+    "slot": "18:00",
+    "status": "private",
+    "niche": "animals",
+    "uploaded_via": "windsor",
+    "note": "Reptile (new group), defence/biology fact; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function), mantis shrimp (crustacean, speed/force), wood frog (amphibian, freeze survival). The 23:00 run should pick another group (insect, bird, mammal or ocean life) and another kind of fact (not a defence)."
   }
 ]
