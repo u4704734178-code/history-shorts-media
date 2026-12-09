@@ -258,9 +258,11 @@
     ],
     "file": "videos/2026-12-09-lyrebird-chainsaw.mp4",
     "slot": "23:00",
-    "status": "private",
+    "status": "scheduled",
     "niche": "animals",
     "uploaded_via": "zapier",
-    "note": "Bird / sound-mimicry ability (not a defence); different from today's 18:00 horned lizard (reptile, blood-squirt defence). Windsor upload refused at ~19:22 Rome (plan limit 1 YouTube upload a day); uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-09T18:22:02Z. Waiting for the owner's OK to schedule 23:00."
+    "note": "Bird / sound-mimicry ability (not a defence); different from today's 18:00 horned lizard (reptile, blood-squirt defence). Windsor upload refused at ~19:22 Rome (plan limit 1 YouTube upload a day); uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-09T18:22:02Z. Scheduled for 23:00 Rome via Windsor update_video_details after the owner's OK.",
+    "published_at": "2026-12-09T23:00:00+01:00",
+    "owner_ok": "2026-12-09 ~19:30 Rome: owner said ok in the 23:00 run"
   }
 ]
