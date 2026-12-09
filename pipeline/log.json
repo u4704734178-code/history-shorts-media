@@ -232,9 +232,11 @@
     ],
     "file": "videos/2026-12-09-horned-lizard-blood.mp4",
     "slot": "18:00",
-    "status": "private",
+    "status": "scheduled",
     "niche": "animals",
     "uploaded_via": "windsor",
-    "note": "Reptile (new group), defence/biology fact; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function), mantis shrimp (crustacean, speed/force), wood frog (amphibian, freeze survival). The 23:00 run should pick another group (insect, bird, mammal or ocean life) and another kind of fact (not a defence)."
+    "note": "Reptile (new group), defence/biology fact; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function), mantis shrimp (crustacean, speed/force), wood frog (amphibian, freeze survival). The 23:00 run should pick another group (insect, bird, mammal or ocean life) and another kind of fact (not a defence).",
+    "published_at": "2026-12-09T18:00:00+01:00",
+    "owner_ok": "2026-12-09 ~13:00 Rome: owner said ok in the 18:00 run"
   }
 ]
