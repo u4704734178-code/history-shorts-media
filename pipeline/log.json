@@ -238,5 +238,29 @@
     "note": "Reptile (new group), defence/biology fact; different from pigeon (bird), Greenland shark (fish, lifespan), wombat (mammal, body function), mantis shrimp (crustacean, speed/force), wood frog (amphibian, freeze survival). The 23:00 run should pick another group (insect, bird, mammal or ocean life) and another kind of fact (not a defence).",
     "published_at": "2026-12-09T18:00:00+01:00",
     "owner_ok": "2026-12-09 ~13:00 Rome: owner said ok in the 18:00 run"
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "lyrebird-chainsaw",
+    "topic": "Superb lyrebird (Menura novaehollandiae) vocal mimicry: ~80% of its song is mimicry (Australian Museum); lyrebirds raised around people (mostly captive: Attenborough footage, Adelaide Zoo's Chook, d. 2011, reportedly picked up drills/hammers from nearby construction) copied camera shutters, car alarms, chainsaws; wild males mostly copy other forest birds; during courtship/mating, when a female tries to leave, males mimic a mixed-species mobbing flock's alarm calls, possibly a sensory trap to keep her there (Dalziell et al., Current Biology 2021)",
+    "title": "This bird can sound exactly like a chainsaw 🪚 #animals #shorts",
+    "video_id": "bwXb-qUEaeQ",
+    "duration_s": 47.5,
+    "hook": "This bird can sound exactly like a chainsaw.",
+    "format": "shape-drawn side-view lyrebird whose tail swings from a trailing train up into an upright lyre (banded outer feathers + lacy filaments), live oscilloscope waveforms from the beak (sawtooth chainsaw / chirps / shutter clicks / two-tone alarm), chainsaw icon with running chain teeth + '=' sign, eucalyptus + tree-fern forest silhouette strip, lyre instrument outline with plucked strings + dotted link, cassette tape 'LYREBIRD MIX' with spinning reels + 0->80% COPIED/OWN bar, REC dot + three-row 'have copied' list (camera with flash burst, car with blinking lights, chainsaw) each with its own waveform, swinging CHOOK name tag + REPORTEDLY stamp, tower crane swinging a load over a hazard strip, drill + swinging hammer whose dotted sound waves fly into the bird, music-player tracklist (NOW PLAYING, 5 copied songs with bird icons, highlight stepping down), spotlight cone with silhouette for the twist, courtship stage (male in lyre display, female walking off with arrow, burst of ghost birds with '!' + FAKE stamp, dashed predator outline with '?', pause icon as she stops and turns back)",
+    "voice": "minimax English_expressive_narrator",
+    "music": "D-major lo-fi tape groove 92 bpm (FM e-piano chords, plucked bass, soft kick + noise hats, tape-wow start), forest chirps, two-stroke chainsaw buzz on hook and CHAINSAWS, double shutter clicks, quiet two-tone car alarm, name-tag ding, stamp thud, drill whirr + hammer knocks, playlist blips with chirps, spotlight swell, tension drone + burst of panicked chirps for the fake flock, low predator glide, ends on D major",
+    "sources": [
+      "australian.museum/learn/animals/birds/superb-lyrebird (about 80% of the song is mimicry; chainsaws, car engines, dogs; SE mainland + Tasmania)",
+      "theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529 (no known wild recording of mechanical sounds; Attenborough birds mostly captive; Adelaide Zoo's Chook copied construction tools, car alarm, died 2011 aged 32)",
+      "theconversation.com that-siren-imitating-lyrebird-at-taronga-zoo... 192929 (captive Echo copies alarms; human sounds rare in the wild)",
+      "news.cornell.edu/node/321075 + uow.edu.au 2021 masters-of-mimicry (Dalziell et al., Current Biology 2021: males mimic a mixed-species mobbing flock when a female tries to leave or during copulation; likely sensory trap, not certain)"
+    ],
+    "file": "videos/2026-12-09-lyrebird-chainsaw.mp4",
+    "slot": "23:00",
+    "status": "private",
+    "niche": "animals",
+    "uploaded_via": "zapier",
+    "note": "Bird / sound-mimicry ability (not a defence); different from today's 18:00 horned lizard (reptile, blood-squirt defence). Windsor upload refused at ~19:22 Rome (plan limit 1 YouTube upload a day); uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-09T18:22:02Z. Waiting for the owner's OK to schedule 23:00."
   }
 ]
