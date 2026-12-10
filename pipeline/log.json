@@ -282,5 +282,24 @@
     "music_file": "pipeline/music_2026_12_10_1800.py",
     "video_file": "videos/2026-12-10-immortal-jellyfish.mp4",
     "published_at": "2026-12-10T18:00:00+01:00"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "23:00",
+    "slug": "bombardier-beetle",
+    "topic": "Bombardier beetle: two chambers in the abdomen (reservoir of hydroquinones + hydrogen peroxide, reaction chamber with catalase/peroxidase); the mix heats to ~100 C and bursts out as p-benzoquinone spray, pulsed hundreds of times a second (NatGeo: 368-735/s), aimable; Sugiura & Sato 2018 (Biology Letters): Pheropsophus jessoensis swallowed by Japanese toads, ~43% of toads vomited the beetles 12-107 min later, regurgitated beetles alive; depleted beetles mostly died. Sources: National Geographic (x2), Smithsonian Magazine, MIT News 2015 (Arndt et al., Science)",
+    "title": "This beetle fires boiling spray out of its butt 💥 #animals #shorts",
+    "video_id": "yetG0c9ywsk",
+    "hook": "This beetle can fire boiling chemicals out of its butt.",
+    "status": "private",
+    "niche": "animals",
+    "uploaded_via": "zapier",
+    "duration_s": 52.7,
+    "format": "shape-drawn top-down beetle with pulsed puff jet + steam, pinned specimen card with 1 cm scale bar, blueprint cutaway of the abdomen (grid, dimension line, STORAGE chamber filling, valve, BLAST CHAMBER), ant attacker, flow dots + glowing chamber + 20->100 C counter, BURST OUT jet, struck-through ONCE, 1-second pulse barcode filling to ~500 bars, crosshair ring with 3 targets for AIM, toad head rising with eye snapping open, side-view toad with tongue flick, gulp and a riveted porthole on its stomach with the beetle firing inside, 2x5 toad pictogram grid with 4 turning red and spitting beetles, hourglass draining to ALMOST 2 HOURS, ALIVE stamp; 9 scenes",
+    "voice": "minimax English_expressive_narrator",
+    "music": "D-minor 100 bpm pluck groove + shaker, puffs, steam hiss, alarm, boom, accelerating crackle, pew blips, dropout on WILDEST, gulp, muffled thumps, spit glides, stamp, D-major end",
+    "episode_file": "pipeline/ep_2026_12_10_bombardier_beetle.py",
+    "music_file": "pipeline/music_2026_12_10_2300.py",
+    "video_file": "videos/2026-12-10-bombardier-beetle.mp4"
   }
 ]
