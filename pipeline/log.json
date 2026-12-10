@@ -291,7 +291,7 @@
     "title": "This beetle fires boiling spray out of its butt 💥 #animals #shorts",
     "video_id": "yetG0c9ywsk",
     "hook": "This beetle can fire boiling chemicals out of its butt.",
-    "status": "private",
+    "status": "scheduled",
     "niche": "animals",
     "uploaded_via": "zapier",
     "duration_s": 52.7,
@@ -300,6 +300,7 @@
     "music": "D-minor 100 bpm pluck groove + shaker, puffs, steam hiss, alarm, boom, accelerating crackle, pew blips, dropout on WILDEST, gulp, muffled thumps, spit glides, stamp, D-major end",
     "episode_file": "pipeline/ep_2026_12_10_bombardier_beetle.py",
     "music_file": "pipeline/music_2026_12_10_2300.py",
-    "video_file": "videos/2026-12-10-bombardier-beetle.mp4"
+    "video_file": "videos/2026-12-10-bombardier-beetle.mp4",
+    "published_at": "2026-12-10T23:00:00+01:00"
   }
 ]
