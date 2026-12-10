@@ -273,13 +273,14 @@
     "title": "This jellyfish can turn back into a baby 🪼 #animals #shorts",
     "video_id": "An35oGvXTWo",
     "hook": "This jellyfish can turn back into a baby... and grow up all over again.",
-    "status": "private",
+    "status": "scheduled",
     "niche": "animals",
     "uploaded_via": "windsor",
     "duration_s": 58.4,
     "format": "underwater look (light rays, bubbles), shape-drawn medusa, BACK/AGAIN life-cycle loop arrows, fingertip + mm ruler, one-way life ladder, shrink/sink with depth gauge, hour counter + blob->polyp->buds, lab tank with 1-10 counter + 24-month bar, self-drawing infinity + MAYBE stamp, predators closing in, DNA helix + magnifier, loop-arrow CTA; 10 scenes",
     "episode_file": "pipeline/ep_2026_12_10_immortal_jellyfish.py",
     "music_file": "pipeline/music_2026_12_10_1800.py",
-    "video_file": "videos/2026-12-10-immortal-jellyfish.mp4"
+    "video_file": "videos/2026-12-10-immortal-jellyfish.mp4",
+    "published_at": "2026-12-10T18:00:00+01:00"
   }
 ]
