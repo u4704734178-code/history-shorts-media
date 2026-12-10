@@ -264,5 +264,22 @@
     "note": "Bird / sound-mimicry ability (not a defence); different from today's 18:00 horned lizard (reptile, blood-squirt defence). Windsor upload refused at ~19:22 Rome (plan limit 1 YouTube upload a day); uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-09T18:22:02Z. Scheduled for 23:00 Rome via Windsor update_video_details after the owner's OK.",
     "published_at": "2026-12-09T23:00:00+01:00",
     "owner_ok": "2026-12-09 ~19:30 Rome: owner said ok in the 23:00 run"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "18:00",
+    "slug": "immortal-jellyfish",
+    "topic": "Immortal jellyfish (Turritopsis dohrnii): bell ~4.5 mm; when injured, starving or old the medusa shrinks, absorbs its tentacles and sinks as a cyst/blob, which within ~24-36 h becomes a polyp (transdifferentiation) that buds new genetically identical medusae; Shin Kubota reported captive colonies rejuvenating up to 10 times in 2 years; 'immortal' only in theory, still eaten (fish, turtles; polyps by sea slugs); 2022 PNAS genome study (Pascual-Torner et al.: more DNA-repair/protection genes, telomere maintenance). Sources: NHM London, Britannica, phys.org/PNAS",
+    "title": "This jellyfish can turn back into a baby 🪼 #animals #shorts",
+    "video_id": "An35oGvXTWo",
+    "hook": "This jellyfish can turn back into a baby... and grow up all over again.",
+    "status": "private",
+    "niche": "animals",
+    "uploaded_via": "windsor",
+    "duration_s": 58.4,
+    "format": "underwater look (light rays, bubbles), shape-drawn medusa, BACK/AGAIN life-cycle loop arrows, fingertip + mm ruler, one-way life ladder, shrink/sink with depth gauge, hour counter + blob->polyp->buds, lab tank with 1-10 counter + 24-month bar, self-drawing infinity + MAYBE stamp, predators closing in, DNA helix + magnifier, loop-arrow CTA; 10 scenes",
+    "episode_file": "pipeline/ep_2026_12_10_immortal_jellyfish.py",
+    "music_file": "pipeline/music_2026_12_10_1800.py",
+    "video_file": "videos/2026-12-10-immortal-jellyfish.mp4"
   }
 ]
