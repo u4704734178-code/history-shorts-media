@@ -346,8 +346,9 @@
    "cmnh.org peregrine-falcon"
   ],
   "slot": "23:00",
-  "status": "private",
+  "status": "scheduled",
   "niche": "animals",
-  "uploaded_via": "zapier"
+  "uploaded_via": "zapier",
+  "published_at": "2026-12-11T23:00:00+01:00"
  }
 ]
