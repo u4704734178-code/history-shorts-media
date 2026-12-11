@@ -302,5 +302,28 @@
     "music_file": "pipeline/music_2026_12_10_2300.py",
     "video_file": "videos/2026-12-10-bombardier-beetle.mp4",
     "published_at": "2026-12-10T23:00:00+01:00"
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "electric-eel",
+    "topic": "Electric eel (genus Electrophorus): not a true eel but a knifefish (Gymnotiformes) from greater Amazonia; ~80% of the body is electric organs made of stacked electrocytes (NHM); record discharge 860 V from E. voltai (de Santana et al. 2019, Nature Communications; PBS/Cornell), ~7x a 120 V US socket; double pulses make hidden prey twitch and reveal itself (Catania, Science 2014; NatGeo); when cornered it leaps out of the water and presses its chin on the threat so current runs through it (Catania, PNAS 2016; Vanderbilt)",
+    "title": "This animal can zap you with 860 volts ⚡ #animals #shorts",
+    "video_id": "CFFDArw5kHU",
+    "duration_s": 42.0,
+    "hook": "This animal can zap you with up to eight hundred and sixty volts.",
+    "question": "Would you want this power?",
+    "format": "analog voltmeter dial with needle slamming to 860 + volt readout, shape-drawn side-view eel (olive body, orange throat, rippling ribbon fin) with lightning bolts, struck-through EEL + NOT AN EEL stamp, shape-drawn South America with the Amazon drawn in + pulsing pin, x-ray eel filling 80% with glowing organ + length bracket, magnifier into a battery grid stacking up, cascade lighting the batteries + giant bolt, RECORD JOLT chip + 7x with seven US outlet icons, underwater scene with oscilloscope double spikes, sonar rings, fish twitching behind rocks, crosshair + FOUND stamp, leap out of the water against a shape-drawn caiman head with an animated current loop, question card",
+    "voice": "minimax English_expressive_narrator",
+    "music": "E minor groove 100 bpm, mains hum, needle glide, zaps/buzz, battery blips, outlet blips, sonar blips, splash, E-major lift",
+    "sources": [
+      "nhm.ac.uk how-do-electric-eels-work",
+      "pbs.org/wgbh/nova electric-eel-species (860 V)",
+      "news.vanderbilt.edu 2016-06 electric-eels-make-leaping-attacks",
+      "npr.org 2017-09-14 Catania eel shock arm",
+      "nationalgeographic.com 141204 electric eels remote control"
+    ],
+    "slot": "18:00",
+    "status": "private",
+    "niche": "animals"
   }
 ]
