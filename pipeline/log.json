@@ -323,7 +323,8 @@
       "nationalgeographic.com 141204 electric eels remote control"
     ],
     "slot": "18:00",
-    "status": "private",
-    "niche": "animals"
+    "status": "scheduled",
+    "niche": "animals",
+    "published_at": "2026-12-11T18:00:00+01:00"
   }
 ]
