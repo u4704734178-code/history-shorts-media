@@ -86,3 +86,24 @@
 - Data API lifetime counts: Dancing Plague **284**; Cadaver Synod **219**; **Mantis shrimp 147 / 4** (best animal video); **Horned lizard 93 / 2** (climbing: 66 -> 93 since midday); Greenland shark **74**; Lyrebird **57** (40 -> 57); Wood frog **46**; Pigeon **30**; Wombat **24**; Molasses **18**; Defenestration **14**; Immortal jellyfish (18:00 today) **0** at ~19:15 (counter may lag).
 - Read: the two "body weapon" videos (mantis punch, lizard blood squirt) are the top animal performers; one-line impossible physical ability + clear visual action keeps winning. Choice: bombardier beetle (insect, new group; chemical-weapon ability, different from the jellyfish's life-cycle fact), hook "This beetle can fire boiling chemicals out of its butt.", mechanism by ~22 s, pulse/aim payoff by ~30 s, twist (keeps firing inside a toad, gets vomited up alive) at ~33-48 s. 52.7 s.
 - Windsor upload cap (1/day) hit again; Zapier fallback upload worked (video_id yetG0c9ywsk).
+
+## 2026-12-11 — WEEKLY REVIEW (week 1: 2026-12-04 .. 2026-12-10, 13 videos)
+Source: Windsor youtube 153665, pulled 2026-12-11 ~09:35 Rome (Data API lifetime counts for all 13; YouTube Analytics only for the 9 videos published up to 12-08, channel daily rows up to 12-08). Dashboard: https://claude.ai/artifact/CkdNNRZrqGRZDEvefQCRec
+- Channel: **1099 lifetime views** (sum of 13 videos), **3 subscribers**, 36 likes (3.3 per 100 views), **0 comments, 0 shares**. 120 min watched (12-04..08). 93% of analysed views come from the Shorts feed. Top 3 videos = 59% of all views.
+- Ranking (lifetime views): Dancing Plague 284 · Cadaver Synod 219 · **Mantis shrimp 147** (best animal) · Horned lizard 111 · Lyrebird 87 · Greenland shark 74 · Wood frog 51 · Pigeon 30 · Wombat 24 · Jellyfish 20 (<24 h) · Beetle 20 (<24 h) · Molasses 18 · Defenestration 14.
+- **Slots** (videos ≥24 h old): 18:00 median 70.5 (n=6), 23:00 median 51 (n=3). Animals only: 18:00 median 111 (pigeon, mantis, lizard) vs 23:00 median 51 (wombat, frog, lyrebird). Same-day animal pairs: 12-08 mantis 147 vs frog 51 (frog posted late, 23:44); 12-09 lizard 111 vs lyrebird 87. 18:00 leads but n=3 per slot: LOW confidence. Keep both slots (owner rule).
+- **Length is the strongest signal**: Spearman length vs avg view % = −0.83 (n=9); <52 s avg view % 49.3 vs ≥52 s 26.3. Avg view % vs views = +0.73. Best retention: Greenland shark 73.0% at 50.4 s.
+- **Hooks**: "impossible visible ability" animal hooks median 99 (n=4: mantis, lizard, lyrebird, frog) — the most consistent family. Year-led absurd-act history hooks did best (284, 219) but the niche is now animals. Weak: death-toll hook (molasses 18, 14.0% viewed), long act+consequence hook (defenestration 14), animal-as-history (pigeon 30), "poop" topic (wombat 24).
+- Week halves: videos 12-04..07 median 30 views (n=7, spiky); 12-08..09 mature videos median 99 (n=4, steadier). Day of week: one video per day/slot, confounded with topic — no signal.
+- Visual format: every episode uses different custom devices; no measurable link to performance with this sample.
+
+### Plan for next week (daily runs: apply now)
+- Topics: keep the "This animal can <impossible physical ability you can see>" hook; prefer weapons/speed/force/transformation. Not yet used: archerfish, electric eel, peregrine falcon, axolotl, tardigrade, hagfish, cuttlefish, sea cucumber. Avoid animals-in-history and "gross" themes.
+- Put the day's strongest weapon/ability topic at 18:00; survival/record topic at 23:00. Publish exactly at 23:00, never later.
+- Aim for the short end of the current range (~45–50 s) with the mechanism by ~20 s, until the owner decides on the length proposal below.
+
+### Proposed PLAYBOOK changes (NOT applied — waiting for the owner's OK)
+1. Length 40–50 s, hard cap 52 s (PLAYBOOK now says ~45–60 s).
+2. Add a one-line viewer question before the CTA ("Would you rather have this power?" / "Which animal should be next?") and pin a comment with it (0 comments, 0 shares so far).
+3. Fixed hook template "This animal can …" for the animal niche.
+- Speko credit at review time: $3.88.
