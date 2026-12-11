@@ -107,3 +107,4 @@ Source: Windsor youtube 153665, pulled 2026-12-11 ~09:35 Rome (Data API lifetime
 2. Add a one-line viewer question before the CTA ("Would you rather have this power?" / "Which animal should be next?") and pin a comment with it (0 comments, 0 shares so far).
 3. Fixed hook template "This animal can …" for the animal niche.
 - Speko credit at review time: $3.88.
+- 2026-12-11 (owner, after the weekly review): all four proposed changes approved and written into PLAYBOOK.md "Owner overrides" (length 40–50 s / cap 52 s, viewer question before the CTA + in the description, "This animal can …" hook, strongest topic at 18:00). Next weekly review: check whether the question brings comments and whether retention rises with the shorter cut.
