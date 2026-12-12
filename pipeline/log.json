@@ -375,5 +375,33 @@
   "niche": "animals",
   "uploaded_via": "windsor",
   "published_at": "2026-12-12T18:00:00+01:00"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "tardigrade",
+  "topic": "Tardigrades (water bears) survive open space: ~0.5 mm, eight legs; when their habitat dries they retract head and legs into a 'tun', lose most body water (~97% in Spallanzani's observation) and metabolism nearly stops; ESA FOTON-M3 / TARDIS (Sept 2007, J\u00f6nsson): dried tardigrades exposed to space vacuum + cosmic radiation for ~10 days in low Earth orbit (~270 km); most survived vacuum/cosmic radiation (few survived full solar UV), some laid eggs that hatched; Tsujimoto, Imura & Kanda (Cryobiology 2016): Antarctic moss collected Nov 1983, stored at -20 C, thawed May 2014: two tardigrades + one egg revived, one adult laid 19 eggs (14 hatched)",
+  "title": "This animal can survive in space without a spacesuit \ud83d\ude80 #animals #shorts",
+  "video_id": "qMBWJYg8HSE",
+  "duration_s": 47.1,
+  "hook": "This animal can survive in outer space... without a spacesuit.",
+  "question": "Would you nap for thirty years?",
+  "format": "masked starfield panel with Earth limb + floating shape-drawn water bear (segmented barrel body, 8 stubby clawed legs) next to a spacesuit helmet that gets a red ring + slash; big walking water bear on a moss strip with concentric rings and AKA chip; leg counter lighting the 8 legs gold one by one with a big digit, then the animal shrinks into a magnifier ring beside an isometric grain of salt (\u22480.5 mm); drying-moss scene (sun, droplets evaporating with steam squiggles, moss browning) while legs retract and the body curls into a wrinkled tun + TUN chip; water tank draining 100%->~3% beside a red/gold/green vital-signs dial whose needle falls to a pause icon; Earth + dashed orbit with a capsule launching on a curve, orbiting, opening its hatch (glowing tuns) + 10-box day tally; petri dish where a falling drop revives a tun and three eggs crack into babies; translucent ice block over moss with two tuns, 1983->2014 year counter, melting with drips, one water bear ringed in gold with three babies; sleeping tun with rising Z's question card; walking family CTA",
+  "voice": "minimax English_expressive_narrator (pauses tightened to 0.3 s, hook pause 0.45 s)",
+  "music": "E minor dreamy groove 84 bpm (pads Em-C-G-D, plucked bass, celesta), space swell, helmet buzzer, 8 rising leg plinks, shrink glide, steam hiss, curl glide, draining plinks, falling needle + thud, launch rumble, hatch click, 10 day ticks, drop + splash, egg cracks, dropout + thud on THE TWIST, ice ticks, year-roll ticks, thaw glide, baby blips, E-major lift",
+  "sources": [
+   "esa.int Tiny_animals_survive_exposure_to_space (FOTON-M3, Sept 2007, ~3000 tardigrades, TARDIS, J\u00f6nsson)",
+   "nationalgeographic.com tardigrades-become-first-animals-to-survive-vacuum-of-space (10 days, ~270 km, UV killed most, eggs hatched)",
+   "snexplores.org why-tardigrades-tough-space-dehydration (grain of salt, 8 legs, 97% water loss, tun)",
+   "nationalgeographic.com/animals/invertebrates/facts/tardigrades-water-bears (0.5 mm, water bear name)",
+   "sciencedaily.com 2016/02/160216104552 (Tsujimoto et al., Cryobiology 2016: 1983 moss, -20 C, revived 2014, reproduced)"
+  ],
+  "episode_file": "pipeline/ep_2026_12_12_tardigrade.py",
+  "music_file": "pipeline/music_2026_12_12_2300.py",
+  "file": "videos/2026-12-12-tardigrade.mp4",
+  "slot": "23:00",
+  "status": "private",
+  "niche": "animals",
+  "uploaded_via": "zapier",
+  "note": "Micro-animal (new group), survival/record fact for the 23:00 slot; different from today's 18:00 archerfish (fish, ranged weapon). Windsor upload refused at ~19:23 Rome (1 upload/day plan limit); uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-12T18:23:30Z."
  }
 ]
