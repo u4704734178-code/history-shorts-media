@@ -371,8 +371,9 @@
    "sites.nd.edu biomechanics-in-the-wild archerfish"
   ],
   "slot": "18:00",
-  "status": "private",
+  "status": "scheduled",
   "niche": "animals",
-  "uploaded_via": "windsor"
+  "uploaded_via": "windsor",
+  "published_at": "2026-12-12T18:00:00+01:00"
  }
 ]
