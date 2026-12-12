@@ -399,9 +399,11 @@
   "music_file": "pipeline/music_2026_12_12_2300.py",
   "file": "videos/2026-12-12-tardigrade.mp4",
   "slot": "23:00",
-  "status": "private",
+  "status": "scheduled",
   "niche": "animals",
   "uploaded_via": "zapier",
-  "note": "Micro-animal (new group), survival/record fact for the 23:00 slot; different from today's 18:00 archerfish (fish, ranged weapon). Windsor upload refused at ~19:23 Rome (1 upload/day plan limit); uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-12T18:23:30Z."
+  "note": "Micro-animal (new group), survival/record fact for the 23:00 slot; different from today's 18:00 archerfish (fish, ranged weapon). Windsor upload refused at ~19:23 Rome (1 upload/day plan limit); uploaded as private via Zapier (YouTube, channel AboutThings) at 2026-12-12T18:23:30Z. Scheduled for 23:00 Rome via Windsor update_video_details after the owner's OK.",
+  "published_at": "2026-12-12T23:00:00+01:00",
+  "owner_ok": "2026-12-12 ~19:31 Rome: owner said ok in the 23:00 run"
  }
 ]
