@@ -55,6 +55,6 @@ Never make a video public without the owner's OK in that session.
   - From 2026-12-07 go back to history unless the owner says otherwise. (Superseded: the owner moved the channel to animal facts from the 2026-12-07 23:00 slot, see above.)
 
 ## Owner directives (read every run)
-- **23:00 slot paused 2026-12-13 .. 2026-12-15** (owner, 2026-12-12 ~19:35 Rome, to save plan limits): only the 18:00 video on those days; the evening run resumes on Wednesday 2026-12-16. The 18:00 run keeps going as usual. The weekly review should not count the missing 23:00 videos as failures.
+- **23:00 slot paused from 2026-12-13 until the owner says otherwise** (owner, 2026-12-12: pause to save plan limits; 2026-12-16 ~13:00 Rome: "sospendi momentaneamente l'attività", so the planned Wednesday restart did not happen). Only the 18:00 run may still be active. The weekly review should not count the missing 23:00 videos as failures.
 - **Slots never move.** Every new video goes to its own slot, 18:00 or 23:00 Europe/Rome, even when an earlier video was late or published by hand at another time.
 - **Theme of the day — 2026-12-06: ANIMALS.** Both of today's videos (18:00 and 23:00) must be true history stories centred on animals. Keep them different from each other: another animal, era and region. The owner sets daily themes: when the owner names one, write it here with the date and follow it on that day.
