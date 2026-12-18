@@ -137,3 +137,29 @@ Source: Windsor youtube 153665, pulled 2026-12-11 ~09:35 Rome (Data API lifetime
 - Data API lifetime counts: **Tardigrade (23:00 12-12) 524 views / 12 likes in ~13.5 h** — new channel record; **Peregrine falcon 459 / 16** (338 -> 459 since last night); Dancing Plague 287; Cadaver Synod 224; **Archerfish (18:00 12-12) 199 / 4 in ~18.5 h** (best 18:00 animal start); Mantis 150; Lyrebird 122; Horned lizard 117; Electric eel 87; Greenland shark 79; Jellyfish 72; Wood frog 55; Beetle 55; Pigeon 31; Wombat 30; Molasses 23; Defenestration 16.
 - Read: three in a row confirm the pattern: impossible ability + a familiar human object in the hook/title (race car 459, spacesuit 524, water gun 199) beats number-only hooks (860 volts 87). Both slots can win with it. Choice for 18:00 (weapon/speed slot): **chameleon tongue** (reptile; ballistic weapon + speed, different from the archerfish's water jet and the tardigrade's survival), hook "This animal can fire its tongue from zero to sixty... in a hundredth of a second." (familiar object: sports car 0-60, in the title), catapult mechanism by ~16 s, 264 g at ~18-20 s, reach 2.5x, sticky mucus + prey 1/3 weight, twist (spring-powered shot stays fast in the cold), question "Would you want a tongue like this?". **44.6 s**. Windsor upload worked (video_id 51ocgFQ06LI). Speko credit before voicing: $3.47.
 
+
+## 2026-12-18 — WEEKLY REVIEW (week 2: 2026-12-11 .. 2026-12-17)
+Source: Windsor youtube 153665, pulled 2026-12-18 ~09:40 Rome. Data API lifetime counts for all 18 log entries; YouTube Analytics per video per day up to **2026-12-15** (12-16/17 not in yet). Raw pulls + computed tables: `pipeline/reviews/2026-12-18/` (raw_*.json, analysis.json). Dashboard: https://claude.ai/artifact/8tfEPgaW1zErokmeAttneN
+- Context: only 4 videos went public this week (12-11 eel 18:00, falcon 23:00; 12-12 archerfish 18:00, tardigrade 23:00). 23:00 paused from 12-13 and activity suspended from 12-16 (owner). **Chameleon tongue (51ocgFQ06LI, 12-13 18:00) is still private, 0 views** — never got the owner's OK.
+- Channel: **2774 lifetime views** (17 public videos), **5 subscribers**, 86 likes (3.1 per 100 views), **0 comments**, **3 shares** (first ever: falcon, tardigrade, archerfish). 558 min watched. Top 3 videos = 52.3% of views.
+- Week 2 vs week 1 (Analytics, daily sums): views **1669 vs 1104 (+51%)**, minutes **401 vs 157 (+155%)**, likes 50 vs 36, shares 3 vs 0, channel subs +4/−2 vs +3/−0 — with 4 new videos instead of 13.
+- **Pause effect**: daily views 897 (12-12) → 256 → 25 → 7 (12-15). Median video gets 91.3% of its views on its release day + the day after (Pacific days). The back catalogue brings almost nothing: no uploads ≈ no views. (Not a failure — owner's choice — but the clearest signal of the week.)
+- Ranking (lifetime views): **Tardigrade 644** · **Peregrine falcon 521** · Dancing Plague 287 · Archerfish 258 · Cadaver Synod 224 · Mantis 150 · Lyrebird 122 · Horned lizard 117 · Electric eel 88 · Greenland shark 79 · Jellyfish 74 · Wood frog 55 · Beetle 55 · Pigeon 31 · Wombat 30 · Molasses 23 · Defenestration 16.
+- **Hook (strongest signal, n=4)**: "ability + familiar human object" (spacesuit, race car, water gun, chainsaw) median **389.5 views / 53.8% viewed** vs "impossible ability" without object median 74 / 39.9% (n=5). Number-only hook (eel, 860 volts) 88 views despite 54.8% viewed.
+- **Length**: ≤50 s median 53.2% viewed / 241 views (n=6) vs >52 s 39.3% / 55 (n=8). Spearman length↔% viewed −0.50, length↔views −0.66 (n=17). Confounded with time (shorter videos are also the newer ones with better hooks).
+- **Week-2 cohort vs week-1 animals**: median 389.5 vs 74 views, 58.6% vs 39.9% viewed, 47.5 s vs 53 s. The 12-11 rules (40–50 s, question, "This animal can…") line up with the jump, but n=4 can't separate length from hook.
+- **Slots**: week 2, 23:00 beat 18:00 both days (falcon 521 vs eel 88; tardigrade 644 vs archerfish 258): 1165 vs 346 views. All same-day pairs: 23:00 won 6/8; counting only pairs where the 23:00 video went out on time: 4/5. Medians all videos: 23:00 100.5 (n=8) vs 18:00 88 (n=9); means 216 vs 116 (driven by the two records). This reverses week 1's 18:00 lead. LOW–MEDIUM confidence (topic/hook confounded with slot). 23:00 Rome = 17:00 New York.
+- **Viewer question**: 0 comments on all 4 videos that had it; the 3 shares all came on those videos. Inconclusive.
+- Day of week / visual format: no measurable signal (one video per day/slot, confounded with topic).
+- Retention data note: 12-11 Analytics rows for old videos show replay anomalies (>150% viewed, e.g. molasses 702% lifetime); excluded from "% viewed" (views-weighted daily average).
+
+### Plan for next week (daily runs: apply when activity resumes)
+- First video when the owner restarts: publish the ready **chameleon** (51ocgFQ06LI, 45 s) at the next slot after the owner's OK, then continue with new topics. Do not re-upload it.
+- Hooks: pair the impossible ability with a familiar human object, in the first line **and** the title (race car, spacesuit, water gun, chainsaw, sports car). Avoid number-only hooks. Unused candidates: pistol shrimp (louder than a gunshot), basilisk lizard (runs on water), cuttlefish (skin like a screen), hummingbird (heart faster than an engine), octopus (opens jars), bolas spider (throws a lasso).
+- Length: aim 44–48 s inside the 40–50 s rule.
+- Speko credit at review time: **$3.39** (~40 videos at ~$0.08).
+
+### Proposed PLAYBOOK changes (NOT applied — waiting for the owner's OK)
+1. Make the "familiar human object" hook mandatory (owner override 3 currently says only "This animal can …").
+2. Slot: if only one video a day, put it at **23:00** for one week and compare; with two a day, the strongest topic goes to 23:00 instead of 18:00 (override 4 says 18:00).
+3. Replace the open viewer question with a binary choice ("Falcon or cheetah? Comment F or C") and have the owner pin it.
