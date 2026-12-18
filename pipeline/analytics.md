@@ -163,3 +163,6 @@ Source: Windsor youtube 153665, pulled 2026-12-18 ~09:40 Rome. Data API lifetime
 1. Make the "familiar human object" hook mandatory (owner override 3 currently says only "This animal can …").
 2. Slot: if only one video a day, put it at **23:00** for one week and compare; with two a day, the strongest topic goes to 23:00 instead of 18:00 (override 4 says 18:00).
 3. Replace the open viewer question with a binary choice ("Falcon or cheetah? Comment F or C") and have the owner pin it.
+
+## 2026-12-18 (owner, ~17:50 Rome)
+- Restart: one video a day at 23:00 from 2026-12-19; chameleon (51ocgFQ06LI) scheduled 2026-12-18 23:00. Of the 3 weekly proposals only 'strongest topic at 23:00' approved.
