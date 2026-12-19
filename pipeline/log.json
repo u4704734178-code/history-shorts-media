@@ -434,5 +434,30 @@
     "uploaded_via": "windsor",
     "note": "made 2026-12-13 for 18:00, held private during the pause; published 2026-12-18 23:00 on owner OK",
     "published_at": "2026-12-18T23:00:00+01:00"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "cuttlefish-skin",
+    "topic": "Cuttlefish skin works like a screen: up to millions of chromatophores ('biological colour pixels'), each an elastic pigment sac ringed by radial muscles controlled by motor neurons: muscles contract -> sac expands, relax -> shrinks; changes in a fraction of a second (Reiter et al. 2018, Nature; Max Planck/phys.org); skin sculpture: muscles raise nodes/spikes/blades to break up the outline; cuttlefish thought to be colorblind yet match surroundings (NatGeo, Hanlon); broadclub cuttlefish passes dark stripes down head and arms while approaching crabs, likely overwhelming the crab's motion vision so it misses the looming approach (Santon, Troscianko, Heatubun & How 2025, Science Advances; Univ. of Bristol)",
+    "title": "This animal's skin works like a TV screen 📺 #animals #shorts",
+    "video_id": "FZQMZdinrJg",
+    "duration_s": 47.1,
+    "hook": "This animal can turn its skin into a living TV screen.",
+    "question": "Would you want skin like this?",
+    "format": "pixel-dot cuttlefish (mantle = grid of colour sacs driven by pattern functions, W-pupil eye, wavy fin, 8 arms) inside an old wooden TV with antennas, knobs and scanlines; cousin bracket with an octopus silhouette; magnifying lens zooming into the skin whose round sacs morph into square pixels; giant single-chromatophore diagram (sac + 12 radial muscles + nerve from a brain with travelling pulses) that SQUEEZEs open, RELAXes shut, then flickers; papillae spikes growing over a rock + seaweed seabed; film-strip NOW PLAYING frame with dark stripes running down the body, crab eyes spinning with ?, tentacle strike + TOO LATE stamp; W-pupil eye with colour swatches draining to grey; colour patchwork the cuttlefish blends into + HOW?; question card; CTA back on the TV",
+    "voice": "minimax English_expressive_narrator (pauses tightened to 0.28 s, hook pause 0.38 s)",
+    "music": "D dorian watery groove 92 bpm (Dm7-G-Am7-C pads, plucked bass, shaker, celesta, bubbles), TV switch-on, pixel blips, SQUEEZE swell+thud, RELAX glide, nerve/flicker blips, spike creak, projector ticks, tentacle strike, dropout+thud on THE TWIST, draining celesta, D-major lift",
+    "sources": [
+      "phys.org/news/2018-10-elucidating-cuttlefish-camouflage (Reiter et al., Nature 2018)",
+      "nationalgeographic.com/animals/article/cuttlefish-shape-color-predators",
+      "bristol.ac.uk/news/2025/march/cuttlefish-camouflage.html (Santon et al., Science Advances 2025)"
+    ],
+    "episode_file": "pipeline/ep_2026_12_19_cuttlefish.py",
+    "music_file": "pipeline/music_2026_12_19_2300.py",
+    "file": "videos/2026-12-19-cuttlefish-skin.mp4",
+    "slot": "23:00",
+    "status": "private",
+    "niche": "animals",
+    "uploaded_via": "windsor"
   }
 ]

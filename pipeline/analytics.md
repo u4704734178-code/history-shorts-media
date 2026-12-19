@@ -166,3 +166,8 @@ Source: Windsor youtube 153665, pulled 2026-12-18 ~09:40 Rome. Data API lifetime
 
 ## 2026-12-18 (owner, ~17:50 Rome)
 - Restart: one video a day at 23:00 from 2026-12-19; chameleon (51ocgFQ06LI) scheduled 2026-12-18 23:00. Of the 3 weekly proposals only 'strongest topic at 23:00' approved.
+
+## 2026-12-19 (23:00 run, first day of one-video-a-day)
+- Windsor youtube, account 153665, ~19:20 Rome (Data API lifetime counts): Tardigrade 644 · Peregrine falcon 521 · Dancing Plague 287 · Archerfish 259 · Cadaver Synod 224 · Mantis 150 · Lyrebird 122 · Horned lizard 117 · Electric eel 88 · Greenland shark 79 · Jellyfish 74 · Wood frog 55 · Beetle 55 · Pigeon 31 · Wombat 30 · Molasses 23 · Defenestration 16 · **Chameleon (public 12-18 23:00) 10 views / 1 like in ~20 h**. Comments still 0 everywhere. Speko credit $3.39.
+- Read: the chameleon's weak start (10 vs 199-644 for the 12-11/12 videos at a similar age) fits the weekly finding that the channel went cold during the pause (daily views 897 -> 7): the feed needs a few consecutive daily uploads to warm up again, so judge this week's videos against each other, not against the falcon/tardigrade peak. Hook family still to use: ability + familiar human object.
+- Choice: **cuttlefish** (mollusc, new group; transformation/skin ability, different from the chameleon's ballistic tongue), hook "This animal can turn its skin into a living TV screen." (familiar object: TV screen, also in the title), pixels by ~11 s, muscle mechanism by ~21 s, bumps/spikes, broadclub stripes vs crab at ~25-34 s, twist (probably colorblind, yet matches) at ~35-42 s, question "Would you want skin like this?". **47.1 s**. Windsor upload worked (video_id FZQMZdinrJg).
