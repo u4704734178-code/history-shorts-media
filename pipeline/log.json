@@ -459,7 +459,9 @@
     "status": "published",
     "niche": "animals",
     "uploaded_via": "windsor",
-    "note": "2026-12-20 run: Windsor shows 346 lifetime views, so it went public outside this pipeline (exact time unknown); published_at left empty."
+    "note": "2026-12-20 run: Windsor shows 346 lifetime views, so it went public outside this pipeline (exact time unknown); published_at left empty.",
+    "published_at": "2026-12-20T05:04:49+01:00",
+    "publish_note": "Went public at 05:04 Rome per Windsor Data API published_at (outside the 23:00 slot); found by the 2026-12-20 weekly review."
   },
   {
     "date": "2026-12-20",

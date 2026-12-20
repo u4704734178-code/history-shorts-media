@@ -175,3 +175,29 @@ Source: Windsor youtube 153665, pulled 2026-12-18 ~09:40 Rome. Data API lifetime
 ## 2026-12-20 (23:00 run)
 - Windsor youtube, account 153665, ~19:20 Rome (Data API lifetime counts): Tardigrade 645 · Peregrine falcon 521 · **Cuttlefish (12-19) 346 / 3 likes** — went public outside the pipeline (log said private), best start since the 12-12 videos · Dancing Plague 287 · Archerfish 259 · Cadaver Synod 224 · Mantis 150 · Lyrebird 122 · Horned lizard 117 · Electric eel 88 · Greenland shark 79 · Jellyfish 74 · Wood frog 55 · Beetle 55 · Pigeon 31 · Wombat 30 · Molasses 23 · **Chameleon 14** · Defenestration 16. Comments still 0 everywhere. Analytics 12-15..20: only a handful of views per day on old videos (no rows yet for the new ones).
 - Read: the "ability + familiar human object" hook works again (TV screen 346 vs chameleon 14): the channel is warming up again after the pause. Choice: **pistol shrimp** (crustacean; weapon/sound record, different from the cuttlefish skin), hook "This animal can fire a bubble louder than a gunshot." (familiar object: gunshot, also in the title), jet 60 mph by ~13 s, bubble collapse BANG at ~18 s, 200 dB / sun-hot / flash at ~20-29 s, WWII sonar at ~33-37 s, twist (small claw becomes the new gun) at ~38-43 s, question "Would you want a claw like this?". **48.1 s**. Windsor upload worked (video_id kQwMseSBG68). Speko credit after voicing: $3.22.
+
+## 2026-12-20 — WEEKLY REVIEW (week 3: Mon 2026-12-14 .. Sun 2026-12-20)
+Source: Windsor youtube 153665, pulled 2026-12-20 ~20:40 Rome. Data API lifetime counts for all 20 log entries; YouTube Analytics per video/day and channel/day only up to **2026-12-16** (12-17..20 not in yet, so no Analytics for this week's videos). Raw pulls + code + computed tables: `pipeline/reviews/2026-12-20/` (raw_*.json, analyse.py, build_datasets.py, analysis.json, ds_*.json). Dashboard: https://claude.ai/artifact/VieWHwwm9H7wKd1UbntByH
+- Context: pause until 12-17, restart at one video a day. Public this week: **chameleon** (51ocgFQ06LI, Fri 12-18 23:00) and **cuttlefish** (FZQMZdinrJg — Data API published_at 2026-12-20 05:04 Rome, not 23:00; log said private, fixed in log.json). **Pistol shrimp** (kQwMseSBG68) private, awaiting the owner's OK for 12-20 23:00.
+- Channel: **3136 lifetime views** (sum of 19 public videos; channel counter 3077 lags), **+362 since the 12-18 review** (cuttlefish 346 + chameleon 14 + 2 on old videos), **5 subscribers** (unchanged), 90 likes (+4), **0 comments** on all 19 videos, 3 shares lifetime (Analytics to 12-16).
+- Analytics week 14..16 only: 35 views, 6 min (pause tail: daily views 897 on 12-12 → 3 on 12-16). Week 07..13: 2201 views, 498 min, 13 videos.
+- Ranking (lifetime): Tardigrade 645 · Falcon 521 · **Cuttlefish 346** (3rd) · Dancing Plague 287 · Archerfish 259 · Cadaver Synod 224 · Mantis 150 · Lyrebird 122 · Lizard 117 · Eel 88 · Shark 79 · Jellyfish 74 · Frog 55 · Beetle 55 · Pigeon 31 · Wombat 30 · Molasses 23 · Defenestration 16 · **Chameleon 14** (last).
+- First-day counts (logged by the daily runs): cuttlefish 346 in ~14 h — 3rd best start after tardigrade 524 / falcon 289 at ~13.5 h; chameleon 10 in ~20 h.
+- Hook families (public videos): "ability + familiar object" median **302.5** views / 53.8% viewed (n=6, range 14–645); "impossible ability, no object" 76.5 / 48.4% (n=6); history 123.5 (n=4). Still the best family, but the chameleon shows the object alone is not enough. Difference chameleon vs winners: an abstract stat comparison ("0-60") instead of a concrete object you can see (TV, spacesuit, race car, water gun) — and it was the first upload after a 5-day pause. Can't separate the two (n=1).
+- Length (animals): ≤48 s median 259 views / 54.8% viewed (n=7) · 49–52 s 79 / 38.3% (n=3) · >52 s 55 / 39.9% (n=5). Spearman length↔views −0.32 (n=15). All recent videos are ≤48 s; confounded with time and hook.
+- Slots: no 18:00 video this week (slot off since 12-19), so no same-week comparison. Animals by actual publish hour: 18:00 median 102.5 (n=6) · 23:00 median 55 (n=7, includes the two records, mean 206) · cuttlefish 05:04 Rome (= 23:04 New York) 346 (n=1). LOW confidence.
+- Effect of the 12-18 approved change (one video a day, strongest topic at 23:00): inconclusive — the only true 23:00 video (chameleon) flopped right after the pause, the strong one (cuttlefish) went out off-slot at 05:04.
+- Viewer question: 0 comments on all 6 videos that had it. No effect so far.
+- Day of week / visual format: no measurable signal (one video per day, confounded with topic).
+- Speko credit: **$3.22** (~40 videos at ~$0.08).
+
+### Plan for next week (daily runs: apply now)
+- Publish every day; the feed needs consecutive uploads (pause = near-zero views).
+- Hook: ability + a **concrete everyday object you can see** in the first line and the title (TV, spacesuit, race car, water gun, helmet, lasso, submarine); avoid stat comparisons ("0-60", "860 volts"). Preference, not a mandatory rule (owner decision 12-18).
+- Length 44–48 s.
+- Topic candidates, varied groups: woodpecker (hits harder than a car crash, no helmet), basilisk lizard (runs on water), octopus (opens jars), bolas spider (throws a lasso), hummingbird (heart faster than an engine), axolotl (regrows its heart), bat (sonar like a submarine). Hedge every number with 2–4 sources.
+- Log the real publish time (published_at from Windsor) in log.json for every video.
+
+### Proposed PLAYBOOK changes (NOT applied — waiting for the owner's OK)
+1. If the owner's OK arrives after 23:00, ask whether to publish immediately instead of waiting for the next slot, so no day is skipped (step 11 now says "next free slot"; "Slots never move").
+2. Optional publish-time test, only if the owner wants it: the cuttlefish at 05:04 Rome (23:04 New York) did well, n=1. Default: stay at 23:00 and keep logging the real time.
