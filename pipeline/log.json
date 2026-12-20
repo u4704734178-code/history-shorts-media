@@ -456,8 +456,25 @@
     "music_file": "pipeline/music_2026_12_19_2300.py",
     "file": "videos/2026-12-19-cuttlefish-skin.mp4",
     "slot": "23:00",
-    "status": "private",
+    "status": "published",
     "niche": "animals",
-    "uploaded_via": "windsor"
+    "uploaded_via": "windsor",
+    "note": "2026-12-20 run: Windsor shows 346 lifetime views, so it went public outside this pipeline (exact time unknown); published_at left empty."
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "23:00",
+    "slug": "pistol-shrimp",
+    "niche": "animals",
+    "status": "private",
+    "published_at": null,
+    "video_id": "kQwMseSBG68",
+    "uploaded_via": "windsor",
+    "title": "This animal can fire a bubble louder than a gunshot 💥 #animals #shorts",
+    "topic": "Pistol/snapping shrimp (Alpheidae): smaller than a thumb, one giant claw; snapping it shut shoots a water jet ~60 mph (WHOI) that opens a cavitation bubble whose collapse makes the snap (Versluis et al. 2000, Science), ~200+ dB underwater (WHOI up to ~220 dB re 1 uPa); bubble briefly may reach ~sun-surface temperature and emits a flash (Lohse et al. 2001, Nature 'shrimpoluminescence'); shock wave stuns small prey; WWII colonies interfered with US Navy sonar (WHOI); if the snapping claw is lost the small pincer transforms into a new snapper (claw reversal, Biol. Bull.).",
+    "hook": "This animal can fire a bubble louder than a gunshot.",
+    "question": "Would you want a claw like this?",
+    "length_s": 48.1,
+    "format": "Shape-drawn shrimp with hinged giant claw; comic BANG burst; thumb for scale; claw close-up + speedometer to 60 mph; SLOW MOTION panel with frame counter (bubble grows/collapses into shock rings); 200 dB counter + segmented level meter; thermometer to rotating sun + white flash; shock rings flip a fish and a crab; WWII sub over a sonar screen drowning in crackle; claw pops off, small claw grows. Music: E-minor 100 bpm reef groove."
   }
 ]
