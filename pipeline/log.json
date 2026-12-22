@@ -468,8 +468,8 @@
     "slot": "23:00",
     "slug": "pistol-shrimp",
     "niche": "animals",
-    "status": "private",
-    "published_at": null,
+    "status": "public",
+    "published_at": "2026-12-22T12:38:25+01:00",
     "video_id": "kQwMseSBG68",
     "uploaded_via": "windsor",
     "title": "This animal can fire a bubble louder than a gunshot 💥 #animals #shorts",
@@ -477,7 +477,8 @@
     "hook": "This animal can fire a bubble louder than a gunshot.",
     "question": "Would you want a claw like this?",
     "length_s": 48.1,
-    "format": "Shape-drawn shrimp with hinged giant claw; comic BANG burst; thumb for scale; claw close-up + speedometer to 60 mph; SLOW MOTION panel with frame counter (bubble grows/collapses into shock rings); 200 dB counter + segmented level meter; thermometer to rotating sun + white flash; shock rings flip a fish and a crab; WWII sub over a sonar screen drowning in crackle; claw pops off, small claw grows. Music: E-minor 100 bpm reef groove."
+    "format": "Shape-drawn shrimp with hinged giant claw; comic BANG burst; thumb for scale; claw close-up + speedometer to 60 mph; SLOW MOTION panel with frame counter (bubble grows/collapses into shock rings); 200 dB counter + segmented level meter; thermometer to rotating sun + white flash; shock rings flip a fish and a crab; WWII sub over a sonar screen drowning in crackle; claw pops off, small claw grows. Music: E-minor 100 bpm reef groove.",
+    "note": "Went public 2026-12-22 12:38 Rome outside the pipeline (Data API published_at 11:38:25Z)."
   },
   {
     "date": "2026-12-21",
@@ -494,5 +495,21 @@
     "question": "Would you trade heads with a woodpecker?",
     "length_s": 44.3,
     "format": "Shape-drawn woodpecker on bark trunk with pecking head + wood chips; vibrating jackhammer silhouette; 1-second stopwatch with 20 ticks lighting; two-bar chart 1,200 g vs ~80 g with football helmet + red concussion line, 15x; X-ray head cross-section with spring (OLD IDEA stamp); blueprint helmet with springs; scrolling high-speed film strip + THE OPPOSITE stamp over a crossed-out spring; hammer + split cards soft vs stiff head; brain-size comparison human vs woodpecker; head-swap arrows for the question. Music: D-dorian 104 bpm with woodblock knocks."
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "23:00",
+    "slug": "bolas-spider",
+    "niche": "animals",
+    "status": "private",
+    "published_at": null,
+    "video_id": "fB6vHr4Om90",
+    "uploaded_via": "windsor",
+    "title": "This spider hunts moths with a sticky lasso 🕷️ #animals #shorts",
+    "topic": "Bolas spider (Mastophora and relatives): hunting females build no web, hang from a single thread and swing a short silk line tipped with a sticky glob (~2.5 mm, folded fibre in a sticky matrix) (Yeargan 1994, Annu. Rev. Entomol., via Wikipedia); emit chemicals mimicking moth sex pheromones, catching only male moths (UKY: 492 prey, 93% two species, all males); M. hutchinsoni produces both prey pheromones early in the evening and stops the first later at night, when the late-flying moth (after ~11 pm) would be repelled by it (Haynes et al. 2002, Chemoecology; UKY); unused bolas eaten after at most ~30 min (Yeargan 1994); some females rest disguised as bird droppings; females 10-20 mm, males <2 mm.",
+    "hook": "This spider can catch moths with a sticky lasso.",
+    "question": "Would you want a lasso like this?",
+    "length_s": 42.0,
+    "format": "night sky + swinging glue-ball pendulum, field-guide specimen tag, orb web drawn then NO WEB stamp, callout diagram with magnifier inset, perfume bottle spray, scent trail with moths + STUCK stamp, night timeline with two scent bars (~11 PM), hourglass + eaten/fresh glue ball, spot-the-spider leaf cards"
   }
 ]
