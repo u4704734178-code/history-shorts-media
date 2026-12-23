@@ -212,3 +212,4 @@ Source: Windsor youtube 153665, pulled 2026-12-20 ~20:40 Rome. Data API lifetime
 
 ## 2026-12-23 (owner, ~13:55 Rome)
 - 18:00 slot back on from 2026-12-23 to 2027-01-04 (two videos a day); weekly review should compare the slots again for that period.
+- Same day: owner wants the 18:00 videos to be everyday-life fun facts in a cartoon style (new voice English_radiant_girl). Weekly review: compare 'everyday' (18:00) vs 'animals' (23:00).
