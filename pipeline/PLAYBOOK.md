@@ -55,6 +55,7 @@ Never make a video public without the owner's OK in that session.
   - From 2026-12-07 go back to history unless the owner says otherwise. (Superseded: the owner moved the channel to animal facts from the 2026-12-07 23:00 slot, see above.)
 
 ## Owner directives (read every run)
+- **From 2026-12-23 to 2027-01-04 included (owner, 2026-12-23 ~13:55 Rome): TWO videos a day, 18:00 and 23:00 Europe/Rome.** The 18:00 run is back on for this period only. The strongest topic of the day still goes to 23:00; the 18:00 video takes a different animal and a different kind of fact. From 2027-01-05 back to ONE video a day at 23:00 (the 18:00 run turns itself off).
 - **From 2026-12-19 (owner, 2026-12-18 ~17:50 Rome): ONE video a day, at 23:00 Europe/Rome.** The 18:00 slot is off (its scheduled task is disabled) to save plan limits. Only the evening run produces videos. Override 4's "strongest topic to 18:00" no longer applies: the single daily video always gets the strongest topic.
   - Owner decision on the 2026-12-18 weekly proposals: approved "strongest topic at 23:00" (above). NOT approved: making the familiar-object hook mandatory, and the binary-choice viewer question — keep override 2 and 3 as they are (the familiar-object hook stays allowed as one option, not a rule).
   - 2026-12-18: the ready chameleon video (51ocgFQ06LI) is scheduled for 23:00 tonight; no new video is made today.
