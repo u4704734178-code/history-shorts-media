@@ -213,3 +213,8 @@ Source: Windsor youtube 153665, pulled 2026-12-20 ~20:40 Rome. Data API lifetime
 ## 2026-12-23 (owner, ~13:55 Rome)
 - 18:00 slot back on from 2026-12-23 to 2027-01-04 (two videos a day); weekly review should compare the slots again for that period.
 - Same day: owner wants the 18:00 videos to be everyday-life fun facts in a cartoon style (new voice English_radiant_girl). Weekly review: compare 'everyday' (18:00) vs 'animals' (23:00).
+
+## 2026-12-23 (18:00 run — first EVERYDAY / cartoon video)
+- Windsor youtube, account 153665, ~14:10 Rome (Data API lifetime counts): Tardigrade 645 · **Cuttlefish 550** · Peregrine falcon 521 · Dancing Plague 287 · Archerfish 259 · Cadaver Synod 224 · Mantis 150 · Lyrebird 122 · Horned lizard 117 · **Pistol shrimp 111** (+6 in a day, ~26 h public) · Eel 88 · Shark 79 · Jellyfish 74 · Frog 55 · Beetle 55 · Pigeon 34 · Wombat 30 · Molasses 23 · Chameleon 18 · Defenestration 16 · **Woodpecker 15** — went public **12-23 13:45 Rome**, outside the pipeline (~25 min old). Bolas spider (fB6vHr4Om90) still private. Comments still 0 on every video.
+- Everyday niche: no data yet (this is the first). Carry over from animals: a concrete, familiar object in the hook/title works best — onions are the most familiar object possible.
+- Choice: **why onions make you cry** (kitchen/food), hook "Ever wondered why onions make you cry? Spoiler: the onion is fighting back!", mechanism by ~17 s, eyes/tears ~17-25 s, 2025 slow-mo study + 40 m/s vs cough ~28-39 s, tip ~39-44 s, question "What's your no-tears onion trick?" (practical, easy to answer — tests whether a how-to question gets the first comment). **49.4 s** (voice ran long; inside 40–50). Windsor upload worked (video_id IQZ9hQYtyxc). Speko credit after voicing: ~$2.97.
