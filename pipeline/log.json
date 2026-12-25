@@ -562,5 +562,27 @@
     "question": "Would you rather have pruney fingers forever?",
     "length_s": 48.1,
     "format": "Cartoon: finger character, bathtub, myth card with big X, brain + nerve bolt, magnifier vessels squeeze, skin cross-section pucker, nerve OK vs cut, rain tire, marbles + stopwatch + bars, balance scale + stamp, identical fingerprint pads, bathroom-tile + soap-bubble background. Voice English_radiant_girl."
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "18:00",
+    "slug": "pen-cap-hole",
+    "niche": "everyday",
+    "status": "private",
+    "published_at": null,
+    "video_id": "wJSDGdFcBaE",
+    "uploaded_via": "windsor",
+    "file": "videos/2026-12-25-pen-cap-hole.mp4",
+    "title": "Why does your pen cap have a hole? It could save a life 🖊️ #funfacts #shorts",
+    "topic": "Why pen caps have a hole: not for drying ink; the vent lets some air through if a cap is accidentally inhaled, so it is less likely to block the airway completely (BIC per Snopes/Now I Know); ISO 11540 (first 1993, revised 2014/2021) asks for vented caps on writing instruments likely used by children up to 14 (Snopes; Mental Floss cites a minimum airflow of 8 L/min); second hole in the side of many see-through barrels lets air in as ink flows out, equalising pressure so the ink keeps flowing (BIC quoted by Now I Know); 'please don't chew your pen caps'. Child-death statistics deliberately left out of the cartoon narration.",
+    "hook": "Ever noticed the tiny hole in your pen cap? It's not for drying the ink. It might actually save a life!",
+    "question": "Did you know about the second hole?",
+    "duration_s": 48.3,
+    "format": "cartoon: lined notebook-paper background with drifting doodles; original pen-cap character with glowing vent + superhero cape, hair dryer/ink-blot myth X, chomping mouth, airway tube + air puffs through the vent, globe + rule book + VENTED CAPS stamp, pencil cup, sunglasses pen, see-through pen + magnifier on the side hole, INK OUT/AIR IN, two pressure gauges, NO sign; voice English_radiant_girl; 116 bpm F-major plucked/marimba groove",
+    "sources": [
+      "https://www.snopes.com/fact-check/holes-pen-caps-prevent-choking/",
+      "https://nowiknow.com/the-hole-truth-about-ballpoint-pens/",
+      "https://www.mentalfloss.com/article/545682/surprising-reason-why-pen-caps-have-tiny-holes-top"
+    ]
   }
 ]
