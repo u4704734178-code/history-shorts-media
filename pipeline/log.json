@@ -584,5 +584,27 @@
       "https://nowiknow.com/the-hole-truth-about-ballpoint-pens/",
       "https://www.mentalfloss.com/article/545682/surprising-reason-why-pen-caps-have-tiny-holes-top"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "18:00",
+    "slug": "bread-fridge",
+    "niche": "everyday",
+    "status": "private",
+    "published_at": null,
+    "video_id": "MwEJfHNLXm4",
+    "uploaded_via": "windsor",
+    "file": "videos/2026-12-26-bread-fridge.mp4",
+    "title": "Your fridge makes bread go stale FASTER 🍞 #funfacts #shorts",
+    "topic": "Why bread goes stale faster in the fridge: staling is mainly starch recrystallization (retrogradation), not drying out; fresh bread's starch is a soft water-loosened gel, as it cools water leaves the starch and it re-crystallizes, even in humid conditions (BBC Science Focus; Scientific American: 'the most important event in staling is when starch molecules crystallize'); recrystallization is faster at cooler temperatures unless below freezing (Science Focus) -> freeze instead; reheating above starch gelation (~60 C/140 F) disrupts the crystals and softens it again (McGee, On Food and Cooking, via ckbk). The common 'six times faster' figure left out (no primary source found).",
+    "hook": "Your fridge is secretly ruining your bread! In there, bread goes stale even faster.",
+    "question": "Where do you keep your bread?",
+    "duration_s": 46.4,
+    "format": "cartoon: sliding kitchen-tile grid with drifting crumbs; original bread-slice character that turns grey/cracked when stale, fridge character in shades with swinging frosty door, desert-sun 'dried out' myth X, poking finger squish, round microscope window (wavy starch + water drops -> hexagon crystals and back), falling thermometer, rain cloud + kettle, fast-forward sign, freezer chest in shades + pause sign, oven + toaster pop, steam swirls, three-way vote chips; voice English_radiant_girl; 120 bpm G-major plucked/marimba groove with claps",
+    "sources": [
+      "https://www.sciencefocus.com/science/why-does-bread-go-stale/",
+      "https://www.scientificamerican.com/article/experts-why-does-food-get-stale/",
+      "https://app.ckbk.com/reference/food00011c10s001e005se006se002/reheating-reverses-staling"
+    ]
   }
 ]
