@@ -1,0 +1,110 @@
+{
+"rows": [
+{
+"key": "hook|ability + familiar object",
+"kind": "hook",
+"group": "ability + familiar object",
+"n": 8,
+"median_views": 237.0,
+"median_pct": 43.4
+},
+{
+"key": "hook|history",
+"kind": "hook",
+"group": "history",
+"n": 4,
+"median_views": 123.5,
+"median_pct": 32.5
+},
+{
+"key": "hook|impossible ability (no object)",
+"kind": "hook",
+"group": "impossible ability (no object)",
+"n": 6,
+"median_views": 76.5,
+"median_pct": 48.4
+},
+{
+"key": "hook|number-only",
+"kind": "hook",
+"group": "number-only",
+"n": 1,
+"median_views": 88,
+"median_pct": 54.8
+},
+{
+"key": "hook|other animal",
+"kind": "hook",
+"group": "other animal",
+"n": 2,
+"median_views": 32.0,
+"median_pct": 32.9
+},
+{
+"key": "length|<=48 s",
+"kind": "length",
+"group": "<=48 s",
+"n": 8,
+"median_views": 237.0,
+"median_pct": 43.4
+},
+{
+"key": "length|49-52 s",
+"kind": "length",
+"group": "49-52 s",
+"n": 4,
+"median_views": 98.5,
+"median_pct": 57.4
+},
+{
+"key": "length|>52 s",
+"kind": "length",
+"group": ">52 s",
+"n": 5,
+"median_views": 55,
+"median_pct": 39.9
+},
+{
+"key": "slot|18:00",
+"kind": "slot",
+"group": "18:00",
+"n": 6,
+"median_views": 102.5,
+"median_pct": null
+},
+{
+"key": "slot|off-slot",
+"kind": "slot",
+"group": "off-slot",
+"n": 5,
+"median_views": 118,
+"median_pct": null
+},
+{
+"key": "slot|23:00",
+"kind": "slot",
+"group": "23:00",
+"n": 6,
+"median_views": 88.5,
+"median_pct": null
+}
+],
+"meta": [
+{
+"label": "analyse.py",
+"value": "# Weekly review 2026-12-27 (week Mon 12-21 .. Sun 12-27). Input: raw Windsor pulls in this folder + pipeline/log.json.\nimport json, statistics as st, os\nfrom datetime import datetime, timedelta, timezone, date\nD = os.path.dirname(os.path.abspath(__file__)) + '/'\nR = os.path.abspath(D + '../../') + '/'\nlog = json.load(open(R + 'log.json'))\nlife = {r['video']: r for r in json.load(open(D + 'raw_video_lifetime.json'))['data']}\ndaily = json.load(open(D + 'raw_video_daily.json'))['data']\nch = json.load(open(D + 'raw_channel.json'))\nprev = json.load(open(R + 'reviews/2026-12-20/analysis.json'))\nROME = timezone(timedelta(hours=1))\nWK = ('2026-12-21', '2026-12-27')\n\nOBJ = {'peregrine-falcon': 'race car', 'tardigrade': 'spacesuit', 'archerfish': 'water gun', 'lyrebird-chainsaw': 'chainsaw',\n       'chameleon-tongue': 'sports car (0-60)', 'cuttlefish-skin': 'TV screen', 'pistol-shrimp': 'gunshot',\n       'woodpecker': 'jackhammer', 'bolas-spider': 'lasso', 'octopus-jar': 'jar'}\ndef fam(e):\n    if e['niche'] == 'history': return 'history'\n    if e['niche'] == 'everyday': return 'everyday question'\n    if e['slug'] in OBJ: return 'ability + familiar object'\n    if e['slug'] == 'electric-eel': return 'number-only'\n    if e['slug'] in ('pigeon-missile-1943', 'wombat-cubes'): return 'other animal'\n    return 'impossible ability (no object)'\ndef secs(s):\n    h, m, x = map(int, s.split(':')); return h * 3600 + m * 60 + x\ndef wavg_pct(rows):\n    ok = [r for r in rows if r['average_view_percentage'] is not None and r['average_view_percentage'] <= 150 and r['views']]\n    w = sum(r['views'] for r in ok)\n    return round(sum(r['average_view_percentage'] * r['views'] for r in ok) / w, 1) if w else None\n\nan_last = max(r['date'] for r in daily)\nvids = []\nfor e in log:\n    l = life.get(e['video_id'] or '', {})\n    pub = l.get('published_at') if l.get('privacy_status') == 'public' else None\n    pr = datetime.fromisoformat(pub.replace('Z', '+00:00')).astimezone(ROME) if pub else None\n    rows = sorted([r for r in daily if r['video'] == e['video_id']], key=lambda r: r['date'])\n    first2 = None\n    if pr:  # Analytics dates are Pacific: release day (Pacific) + next day\n        pac = (pr.astimezone(timezone(timedelta(hours=-8)))).date()\n        d0, d1 = pac.isoformat(), (pac + timedelta(days=1)).isoformat()\n        first2 = sum(r['views'] for r in rows if r['date'] in (d0, d1)) if d1 <= an_last else None\n    h = pr.hour if pr else None\n    vids.append(dict(slug=e['slug'], id=e['video_id'], log_date=e['date'], log_slot=e['slot'], niche=e['niche'], hook=e['hook'], title=e['title'],\n        question=e.get('question'), family=fam(e), object=OBJ.get(e['slug']), status=l.get('privacy_status') or e['status'],\n        published_rome=pr.strftime('%Y-%m-%d %H:%M') if pr else None, weekday=pr.strftime('%a') if pr else None,\n        actual_slot=None if not pr else ('18:00' if h == 18 and pr.minute < 15 else '23:00' if h == 23 and pr.minute < 15 else f'off-slot {pr.strftime(\"%H:%M\")}'),\n        length_s=secs(l['video_length']) if l.get('video_length') else e.get('duration_s'),\n        views=l.get('video_view_count', 0), likes=l.get('video_like_count', 0), comments=l.get('video_comment_count', 0),\n        an_views=sum(r['views'] for r in rows), an_minutes=sum(r['estimated_minutes_watched'] for r in rows),\n        an_engaged=sum(r['engaged_views'] for r in rows), an_shares=sum(r['shares'] for r in rows),\n        an_subs=sum(r['subscribers_gained'] for r in rows), pct_viewed=wavg_pct(rows), first2_views=first2,\n        this_week=bool(pr and WK[0] <= pr.strftime('%Y-%m-%d') <= WK[1])))\npub = [v for v in vids if v['status'] == 'public']\nfor i, v in enumerate(sorted(pub, key=lambda x: -x['views']), 1): v['rank'] = i\n\n# channel weeks (Analytics, Pacific dates)\ndef wk(lo, hi):\n    rr = [r for r in ch['daily'] if lo <= r['date'] <= hi]; vr = [r for r in daily if lo <= r['date'] <= hi]\n    return dict(range=f'{lo}..{hi}', days_with_data=len(rr), views=sum(r['views'] for r in rr), minutes=sum(r['estimated_minutes_watched'] for r in rr),\n        subs_gained=sum(r['subscribers_gained_channel'] for r in rr), subs_lost=sum(r['subscribers_lost_channel'] for r in rr),\n        likes=sum(r['likes'] for r in vr), shares=sum(r['shares'] for r in vr), comments=sum(r['comments'] for r in vr),\n        published=[v['slug'] for v in pub if lo <= v['published_rome'][:10] <= hi])\nweeks = {'wk50 12-07..12-13': wk('2026-12-07', '2026-12-13'), 'wk51 12-14..12-20': wk('2026-12-14', '2026-12-20'),\n         'wk52 12-21..12-27': wk('2026-12-21', '2026-12-27')}\nsame_span = {'wk51 Mon-Thu 12-14..12-17': wk('2026-12-14', '2026-12-17'), 'wk52 Mon-Thu 12-21..12-24': wk('2026-12-21', '2026-12-24'),\n             'wk50 Mon-Thu 12-07..12-10': wk('2026-12-07', '2026-12-10')}\n\n# production funnel this week (log entries dated in the week)\nmade = [v for v in vids if WK[0] <= v['log_date'] <= WK[1]]\nfunnel = dict(made=len(made), public=len([v for v in made if v['status'] == 'public']),\n    private=len([v for v in made if v['status'] == 'private']), not_uploaded=len([v for v in made if v['status'] not in ('public', 'private')]),\n    by_niche={n: dict(made=len([v for v in made if v['niche'] == n]), public=len([v for v in made if v['niche'] == n and v['status'] == 'public'])) for n in ('animals', 'everyday')},\n    backlog_ready=[dict(slug=v['slug'], id=v['id'], niche=v['niche'], status=v['status']) for v in vids if v['status'] in ('private', 'not_uploaded')])\npub_days = sorted(set(v['published_rome'][:10] for v in pub if WK[0] <= v['published_rome'][:10] <= WK[1]))\nd0 = date.fromisoformat(WK[0]); days = [(d0 + timedelta(days=i)).isoformat() for i in range(7)]\nfunnel['days_with_new_public_video'] = len(pub_days); funnel['days_without'] = [d for d in days if d not in pub_days]\n\n# release effect: channel daily views on days with a release that day (Rome date) vs no release that day or the day before\nrel = set(v['published_rome'][:10] for v in pub)\non, off = [], []\nfor r in ch['daily']:\n    if r['date'] < '2026-12-07': continue\n    dprev = (date.fromisoformat(r['date']) - timedelta(days=1)).isoformat()\n    (on if (r['date'] in rel or dprev in rel) else off).append(r['views'])\nrelease_effect = dict(since='2026-12-07', days_release_or_next=len(on), median_views_release=st.median(on), days_no_release=len(off), median_views_no_release=st.median(off))\n# share of views in first 2 Analytics days (videos with >=4 Analytics days after release)\nshares2 = []\nfor v in pub:\n    if v['first2_views'] is not None and v['an_views'] >= 20: shares2.append(v['first2_views'] / v['an_views'])\nrelease_effect['median_share_first2days'] = round(100 * st.median(shares2), 1); release_effect['n_share'] = len(shares2)\n\n# hook families (public)\nfams = {}\nfor f in sorted(set(v['family'] for v in pub)):\n    g = [v for v in pub if v['family'] == f]; p = [v['pct_viewed'] for v in g if v['pct_viewed'] is not None]\n    fams[f] = dict(n=len(g), median_views=st.median([v['views'] for v in g]), median_pct=round(st.median(p), 1) if p else None, videos=[v['slug'] for v in g])\n# object-hook videos ranked\nobjrank = sorted([dict(slug=v['slug'], object=v['object'], views=v['views'], first2=v['first2_views'], pct=v['pct_viewed'], published=v['published_rome'], slot=v['actual_slot'])\n                  for v in pub if v['family'] == 'ability + familiar object'], key=lambda x: -x['views'])\n# length (animals)\nan = [v for v in pub if v['niche'] == 'animals']\ndef rank(a):\n    s = sorted(range(len(a)), key=lambda i: a[i]); r = [0] * len(a)\n    for k, i in enumerate(s): r[i] = k\n    return r\ndef spear(a, b):\n    ra, rb = rank(a), rank(b); n = len(a); return round(1 - 6 * sum((x - y) ** 2 for x, y in zip(ra, rb)) / (n * (n ** 2 - 1)), 2)\nlb = {'<=48 s': [v for v in an if v['length_s'] <= 48], '49-52 s': [v for v in an if 48 < v['length_s'] <= 52], '>52 s': [v for v in an if v['length_s'] > 52]}\nlength = {k: dict(n=len(g), median_views=st.median([v['views'] for v in g]),\n                  median_pct=round(st.median([v['pct_viewed'] for v in g if v['pct_viewed'] is not None]), 1)) for k, g in lb.items()}\ncorr = dict(n=len(an), length_vs_views=spear([v['length_s'] for v in an], [v['views'] for v in an]))\n# slots (animals, actual publish time)\nslots = {}\nfor v in an:\n    k = v['actual_slot'] if v['actual_slot'] in ('18:00', '23:00') else 'off-slot'\n    slots.setdefault(k, []).append(v['views'])\nslots = {k: dict(n=len(g), median=st.median(g), mean=round(st.mean(g), 1), total=sum(g)) for k, g in slots.items()}\nslot_this_week = [dict(slug=v['slug'], published=v['published_rome'], slot=v['actual_slot']) for v in pub if v['this_week']]\n# question rule: videos with the viewer question (from 2026-12-11) that are public\nq = [v for v in pub if v['log_date'] >= '2026-12-11']\nquestion = dict(public_videos_with_question=len(q), comments=sum(v['comments'] for v in q), views=sum(v['views'] for v in q))\n\nlifetime = dict(channel_view_count=ch['channel']['view_count'], sum_video_views=sum(v['views'] for v in vids), subscribers=ch['channel']['subscriber_count'],\n    likes=sum(v['likes'] for v in vids), comments=sum(v['comments'] for v in vids), shares_analytics=sum(v['an_shares'] for v in vids),\n    minutes_analytics=sum(r['estimated_minutes_watched'] for r in ch['daily']), public_videos=len(pub), videos_on_youtube=ch['channel']['video_count'])\nlifetime['views_since_prev_review'] = lifetime['sum_video_views'] - prev['lifetime']['sum_video_views']\nlifetime['channel_views_since_prev_review'] = lifetime['channel_view_count'] - prev['lifetime']['channel_view_count']\nlifetime['likes_since_prev_review'] = lifetime['likes'] - prev['lifetime']['likes']\nlifetime['likes_per_100'] = round(100 * lifetime['likes'] / lifetime['sum_video_views'], 1)\ngrowth = sorted([dict(slug=v['slug'], now=v['views'], prev=next((p['life_views'] for p in prev['videos'] if p['id'] == v['id']), 0)) for v in vids], key=lambda x: -(x['now'] - x['prev']))\nfor g in growth: g['delta'] = g['now'] - g['prev']\n\nout = dict(pulled_at='2026-12-27 ~20:45 Europe/Rome', analytics_last_day=an_last, analytics_missing=['2026-12-25', '2026-12-26', '2026-12-27'],\n    lifetime=lifetime, weeks=weeks, same_span=same_span, funnel=funnel, release_effect=release_effect, families=fams, object_rank=objrank,\n    length=length, corr=corr, slots=slots, slot_this_week=slot_this_week, question=question, growth=[g for g in growth if g['delta']],\n    channel_daily=ch['daily'], videos=vids, speko_usd=round(ch.get('speko_usd', 0), 2))\njson.dump(out, open(D + 'analysis.json', 'w'), indent=1, ensure_ascii=False)\nif __name__ == '__main__':\n    for k in ['analytics_last_day', 'lifetime', 'weeks', 'same_span', 'funnel', 'release_effect', 'families', 'object_rank', 'length', 'corr', 'slots', 'slot_this_week', 'question', 'growth']:\n        print(k, json.dumps(out[k], ensure_ascii=False))\n    for v in sorted(pub, key=lambda x: x['rank']):\n        print(v['rank'], v['slug'], v['views'], v['likes'], v['length_s'], v['actual_slot'], v['weekday'], v['pct_viewed'], v['first2_views'], v['family'])\n",
+"type": "code",
+"lang": "python"
+},
+{
+"label": "build_datasets.py",
+"value": "# Builds the dashboard datasets from analysis.json (made by analyse.py from the raw Windsor pulls + log.json).\nimport json, os\nD = os.path.dirname(os.path.abspath(__file__)) + '/'\nA = json.load(open(D + 'analysis.json'))\nmeta = [{\"label\": \"analyse.py\", \"value\": open(D + 'analyse.py').read(), \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"build_datasets.py\", \"value\": open(os.path.abspath(__file__)).read(), \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": \"Windsor.ai youtube account 153665 (raw_video_daily.json, raw_video_lifetime.json, raw_channel.json) + pipeline/log.json; pulled 2026-12-27 ~20:45 Rome; YouTube Analytics rows up to 2026-12-24\"}]\nNAMES = {'dancing-plague-1518': 'Dancing Plague 1518', 'molasses-flood-1919': 'Molasses Flood 1919', 'cadaver-synod-897': 'Cadaver Synod 897',\n 'pigeon-missile-1943': 'Pigeon missile', 'greenland-shark': 'Greenland shark', 'prague-defenestration-1618': 'Defenestration 1618',\n 'wombat-cubes': 'Wombat cubes', 'mantis-shrimp-punch': 'Mantis shrimp', 'wood-frog-freeze': 'Wood frog', 'horned-lizard-blood': 'Horned lizard',\n 'lyrebird-chainsaw': 'Lyrebird', 'immortal-jellyfish': 'Immortal jellyfish', 'bombardier-beetle': 'Bombardier beetle', 'electric-eel': 'Electric eel',\n 'peregrine-falcon': 'Peregrine falcon', 'archerfish': 'Archerfish', 'tardigrade': 'Tardigrade', 'chameleon-tongue': 'Chameleon', 'cuttlefish-skin': 'Cuttlefish',\n 'pistol-shrimp': 'Pistol shrimp', 'woodpecker': 'Woodpecker', 'bolas-spider': 'Bolas spider', 'onion-tears': 'Onion tears (everyday)',\n 'octopus-jar': 'Octopus jar', 'wrinkly-fingers': 'Wrinkly fingers (everyday)', 'pen-cap-hole': 'Pen cap hole (everyday)',\n 'bread-fridge': 'Bread in fridge (everyday)', 'tickle-yourself': 'Tickle yourself (everyday)'}\ndef dump(name, rows): json.dump({\"rows\": rows, \"meta\": meta}, open(D + name, 'w'), ensure_ascii=False, indent=0)\n\nrows = []\nfor v in sorted(A['videos'], key=lambda x: (x.get('rank') or 99, x['log_date'])):\n    st = v['status']\n    rows.append(dict(video=NAMES[v['slug']], video_id=v['id'] or '', rank=v.get('rank'), status=st if st in ('public', 'private') else 'non caricato',\n        published_rome=v['published_rome'], made_for=f\"{v['log_date']} {v['log_slot']}\", slot=v['actual_slot'] or ('in attesa di OK' if st == 'private' else 'non caricato'),\n        length_s=v['length_s'], niche=v['niche'], hook_family=v['family'], object=v['object'], hook=v['hook'], views=v['views'], likes=v['likes'],\n        comments=v['comments'], pct_viewed=v['pct_viewed'], first2_views=v['first2_views'], this_week=v['this_week']))\ndump('ds_videos.json', rows)\n\nnewv = {}\nfor v in A['videos']:\n    if v['published_rome']: newv[v['published_rome'][:10]] = newv.get(v['published_rome'][:10], 0) + 1\ndaily = [dict(date=r['date'], views=r['views'], minutes=r['estimated_minutes_watched'], new_public_videos_rome=newv.get(r['date'], 0)) for r in A['channel_daily'] if r['date'] >= '2026-12-07']\ndump('ds_daily.json', daily)\n\nweeks = []\nfor k, w in list(A['weeks'].items()) + list(A['same_span'].items()):\n    weeks.append(dict(week=k, days_with_analytics=w['days_with_data'], views=w['views'], minutes=w['minutes'], likes=w['likes'], shares=w['shares'],\n        comments=w['comments'], subs_gained=w['subs_gained'], videos_published=len(w['published']),\n        views_per_day=round(w['views'] / w['days_with_data'], 1) if w['days_with_data'] else None))\ndump('ds_weeks.json', weeks)\n\ngroups = []\nfor f, g in A['families'].items(): groups.append(dict(key='hook|' + f, kind='hook', group=f, n=g['n'], median_views=g['median_views'], median_pct=g['median_pct']))\nfor k, g in A['length'].items(): groups.append(dict(key='length|' + k, kind='length', group=k, n=g['n'], median_views=g['median_views'], median_pct=g['median_pct']))\nfor k, g in A['slots'].items(): groups.append(dict(key='slot|' + k, kind='slot', group=k, n=g['n'], median_views=g['median'], median_pct=None))\ndump('ds_groups.json', groups)\n\nL, F, RE, Q = A['lifetime'], A['funnel'], A['release_effect'], A['question']\nw52 = A['weeks']['wk52 12-21..12-27']\nk = dict(channel_views=L['channel_view_count'], views_since_prev_review=L['channel_views_since_prev_review'], subscribers=L['subscribers'],\n    likes=L['likes'], likes_since_prev_review=L['likes_since_prev_review'], comments=L['comments'], shares=L['shares_analytics'], public_videos=L['public_videos'],\n    week_views=w52['views'], week_minutes=w52['minutes'], week_days_with_analytics=w52['days_with_data'],\n    made_this_week=F['made'], public_of_made=F['public'], private_waiting=F['private'], not_uploaded=F['not_uploaded'],\n    everyday_made=F['by_niche']['everyday']['made'], everyday_public=F['by_niche']['everyday']['public'],\n    days_with_new_public_video=F['days_with_new_public_video'], backlog_ready=len(F['backlog_ready']),\n    median_views_release_days=RE['median_views_release'], median_views_no_release_days=RE['median_views_no_release'], n_no_release_days=RE['days_no_release'],\n    share_first2days=RE['median_share_first2days'], n_share=RE['n_share'],\n    question_videos=Q['public_videos_with_question'], question_comments=Q['comments'], question_views=Q['views'],\n    analytics_last_day=A['analytics_last_day'], speko_usd=round(A['speko_usd'], 2), speko_videos_left=int(A['speko_usd'] / 0.08))\ndump('ds_kpis.json', [k])\nprint(json.dumps(k)); print(len(rows), len(daily), len(weeks), len(groups))\n",
+"type": "code",
+"lang": "python"
+},
+{
+"label": "Input",
+"value": "Windsor.ai youtube account 153665 (raw_video_daily.json, raw_video_lifetime.json, raw_channel.json) + pipeline/log.json; pulled 2026-12-27 ~20:45 Rome; YouTube Analytics rows up to 2026-12-24"
+}
+]
+}

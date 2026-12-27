@@ -263,3 +263,31 @@ Source: Windsor youtube 153665, pulled 2026-12-20 ~20:40 Rome. Data API lifetime
 - Windsor youtube, account 153665, ~19:20 Rome (Data API lifetime counts): Tardigrade 648 · Cuttlefish 551 · Falcon 521 · Dancing Plague 287 · Archerfish 259 · Cadaver Synod 224 · Woodpecker 215 (+2: tail flat) · Mantis 150 · Lyrebird 122 · Pistol shrimp 118 · Horned lizard 117 · Eel 88 · Shark 79 · Jellyfish 74 · Frog 55 · Beetle 55 · Pigeon 34 · Wombat 30 · Molasses 23 · Chameleon 19 · Defenestration 16. Bolas spider 1; the five everyday videos (onion, fingers, pen cap, bread, tickle) still private, 0 views. Comments 0 everywhere. Nothing public since 12-23: feed cold.
 - Read: concrete-object hooks (spacesuit, TV, race car, water gun, jackhammer) remain the best family; the ready octopus/jar video fits it and is still the strongest animal candidate.
 - **No new 23:00 video made today (5th day in a row).** Retried the ready octopus video on Windsor ~19:20 Rome: refused, 1 upload/day already used by the 18:00 run (12:40 Rome). Zapier connector still needs reconnecting. Fix: Windsor Basic plan, reconnect Zapier, or have the midday run skip its upload one day (or publish one of the 5 private everyday videos / bolas spider, which are already on YouTube).
+
+## 2026-12-27 — WEEKLY REVIEW (week 4: Mon 2026-12-21 .. Sun 2026-12-27)
+Source: Windsor youtube 153665, pulled 2026-12-27 ~20:45 Rome. Data API lifetime counts for all 28 log entries; YouTube Analytics per video/day and channel/day only up to **2026-12-24** (12-25..27 not in yet). Raw pulls + code + computed tables: `pipeline/reviews/2026-12-27/` (raw_*.json, analyse.py, build_datasets.py, analysis.json, ds_*.json). Dashboard: https://claude.ai/artifact/X4e8XZzfjK7GHk9BETG5Y1
+- **Main finding: publishing, not topics, is the bottleneck.** 8 videos made this week (3 animals, 5 everyday) → **1 public** (woodpecker). 6 sit private on YouTube without the owner's OK (bolas spider + onion, wrinkly fingers, pen cap, bread, tickle), octopus never uploaded (Windsor 1 upload/day, Zapier disconnected). Only **2 of 7 days** had a new public video (pistol shrimp 12-22 12:38, woodpecker 12-23 13:45 — both off-slot, published outside the pipeline). No video went out at 18:00 or 23:00.
+- Channel: **3683 lifetime views** (+606 since the 12-20 review: cuttlefish +205, woodpecker 215, pistol shrimp 118), **5 subscribers** (unchanged for 3 weeks), 95 likes (+5), **0 comments** on 21 public videos, 4 shares lifetime.
+- Analytics 12-21..24 (4 days): 352 views, 66 min (Mon–Thu: 352 vs 35 in the pause week and 564 in 12-07..10 with 2 videos/day).
+- **Release effect**: since 12-07, days with a release (or the day after) median 150.5 channel views vs 7 on the other days (n=3, the pause). A video gets a median 93.2% of its views in its first 2 days (n=19). No upload ≈ no views.
+- Ranking (lifetime): Tardigrade 648 · Cuttlefish 551 · Falcon 521 · Dancing Plague 287 · Archerfish 259 · Cadaver Synod 224 · **Woodpecker 215** · Mantis 150 · Lyrebird 122 · **Pistol shrimp 118** · Lizard 117 · Eel 88 · Shark 79 · Jellyfish 74 · Frog 55 · Beetle 55 · Pigeon 34 · Wombat 30 · Molasses 23 · Chameleon 19 · Defenestration 16.
+- Hooks: "ability + familiar object" median **237** views (n=8, range 19–648) vs "impossible ability, no object" 76.5 (n=6), history 123.5 (n=4). Jackhammer 215 / gunshot 118 sit mid-family (both published midday after gap days). Pistol shrimp has the channel's best retention (90.8% viewed, n=1, replays).
+- Length (animals): ≤48 s median 237 views (n=8) · 49–52 s 98.5 (n=4) · >52 s 55 (n=5). Spearman length↔views −0.37 (n=17). Confounded with time and hook.
+- Slots: no 18:00 or 23:00 publication this week → no new slot comparison. Historic animals by real publish time: 18:00 median 102.5 (n=6), 23:00 88.5 (n=6, mean 232.5), off-slot 118 (n=5). LOW confidence.
+- **Everyday (18:00, cartoon) vs animals (23:00)**: impossible to compare — 0 everyday videos public.
+- Viewer question: 0 comments on 8 public videos that had it (2,419 views). Likes are also low on new videos (woodpecker 1 / 215).
+- Effect of the 12-20 plan: "publish every day" not met (2/7 days); concrete-object hooks kept working when published.
+- Speko credit: **$2.54** (~31 videos at ~$0.08).
+
+### Plan for next week (daily runs: apply now)
+- Do not let finished videos pile up: in each run's message, list the private videos waiting for OK and ask the owner to approve them (one OK can cover a calendar).
+- Hook: ability + a concrete everyday object you can see (TV, spacesuit, jackhammer, lasso, jar); no stat comparisons. Length 44–48 s.
+- Animal candidates: basilisk lizard (runs on water), hummingbird, axolotl, bat (sonar like a submarine). Everyday: keep the existing five until they are public.
+- Keep logging the real published_at.
+
+### Proposed PLAYBOOK changes (NOT applied — waiting for the owner's OK)
+1. **Backlog first**: publish the 6 private videos one per slot (18:00 everyday: onion, fingers, pen cap, bread, tickle; 23:00 animals: bolas spider, then octopus) with one OK for the whole calendar. While ≥2 everyday videos are private, the 18:00 run makes no new video.
+2. **Free the 23:00 upload**: while the backlog lasts, the 18:00 run skips its Windsor upload so the day's single upload goes to the 23:00 animal video (octopus first). Alternative: Windsor Basic plan or reconnect Zapier.
+3. Keep the concrete-object hook as the default (preference, already in the plan; not mandatory).
+4. Length target 44–48 s inside the 40–50 s rule.
+5. Viewer question: 0 comments on 8 videos — make it optional, or test for one week with the owner pinning it as a comment every evening.
