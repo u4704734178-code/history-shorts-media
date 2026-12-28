@@ -34,6 +34,10 @@ Two videos a day. Publish slots: **18:00** and **23:00 Europe/Rome** (noon and 5
 Never make a video public without the owner's OK in that session.
 
 ## Owner overrides (dated) — check before step 2
+- **BACKLOG CALENDAR (owner OK, 2026-12-28 ~12:27 Rome).** Finished videos go out before new ones are made:
+  - 18:00 (already scheduled on YouTube): onion 12-28, wrinkly fingers 12-29, pen cap 12-30, bread 12-31, tickle 2027-01-01. On these days the 18:00 run makes NO new video (its step 0 sees the scheduled entry and stops). New everyday videos resume 2027-01-02 to 2027-01-04.
+  - 23:00: bolas spider 12-28 (scheduled). **2026-12-29: the 23:00 run makes NO new video — it uploads the finished `videos/2026-12-23-octopus-jar.mp4` (log entry octopus-jar, title/description/tags already in its log entry; apply the yt-seo description rule if they are missing), then asks the owner's OK and schedules it for 23:00 on 12-29.** New animal videos resume 2026-12-30.
+  - From now on, a finished video never waits: each run's message also lists any video still private and asks for its OK.
 - **From 2026-12-11 onward (owner OK to the weekly review, 2026-12-11): these four rules replace the matching parts of the steps below and of the animal-facts override.**
   1. **Length 40–50 s, hard cap 52 s** (replaces "~45–60 s"). Mechanism/explanation by ~20 s. Cut the script until the final mix is inside 40–50 s; if a render runs over 52 s, trim beats and re-voice before uploading. Reason: week 1, videos under 52 s held 49% avg view vs 26% for longer ones.
   2. **Viewer question before the CTA.** One short line right before "Follow for a fact that sounds made up, every day.", e.g. "Would you rather have this power?" or "Which animal should be next?" (vary it). Put the same question as the first line of the YouTube description. Windsor has no action to post or pin a top-level comment, so in step 11 remind the owner to pin a comment with that question. Reason: 0 comments and 0 shares in week 1.
