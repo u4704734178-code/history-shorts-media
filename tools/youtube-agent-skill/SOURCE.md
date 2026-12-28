@@ -1,0 +1,1 @@
+Source: https://github.com/Jakeschincariol/youtube-agent-skill (commit a2feb21, MIT). Copied 2026-12-28 at the owner's request. Reviewed: the six Python tools use only the standard library, read local files and make no network calls. Use them as described in pipeline/PLAYBOOK.md ("YouTube agent skills").
