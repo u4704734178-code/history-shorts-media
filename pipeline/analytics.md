@@ -291,3 +291,6 @@ Source: Windsor youtube 153665, pulled 2026-12-27 ~20:45 Rome. Data API lifetime
 3. Keep the concrete-object hook as the default (preference, already in the plan; not mandatory).
 4. Length target 44–48 s inside the 40–50 s rule.
 5. Viewer question: 0 comments on 8 videos — make it optional, or test for one week with the owner pinning it as a comment every evening.
+
+## 2026-12-28 (owner, ~12:35 Rome)
+- New niche for all new videos: strange & creepy true stories from countries around the world (23:00 darker / 18:00 lighter, cartoon). Backlog calendar kept as scheduled. Weekly review: compare world-strange vs animals vs everyday; note that the old history videos (Dancing Plague 287, Cadaver Synod 224) were in a similar vein.
