@@ -668,13 +668,17 @@
     "style": "cinematic (cine.py) + word-by-word captions",
     "voice": "minimax English_expressive_narrator, atempo 1.06",
     "file": "videos/2026-12-30-svalbard-no-burials.mp4",
-    "status": "rendering",
+    "status": "private",
     "made_by": "owner chat 2026-12-30 (reference style)",
     "sources": [
       "Wikipedia: Longyearbyen (burial ground used until 1950, 44 buried)",
       "Governor of Svalbard via Euro Weekly News 2025-11 (coffin burials stopped in the 1950s; dying not criminalised)",
       "PMC196410 review of K. Duncan's 1998 expedition (aim: sequence the virus, not obtain viable virus)",
       "GPR survey paper (seven men, 1918, 1,300 km from the North Pole)"
-    ]
+    ],
+    "video_id": "NtnjZMcR67g",
+    "uploaded_via": "windsor",
+    "hook_score": 40,
+    "title_score": 80
   }
 ]
