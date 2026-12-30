@@ -711,8 +711,8 @@
   {
     "date": "2026-12-30",
     "slot": "23:00",
-    "status": "private",
-    "published_at": null,
+    "status": "scheduled",
+    "published_at": "2026-12-30T23:00:00+01:00",
     "video_id": "y1JNag4iXto",
     "niche": "whatif",
     "title": "What if a mosquito was as big as you? 🦟 #whatif #shorts",
