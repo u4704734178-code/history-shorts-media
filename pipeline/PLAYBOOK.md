@@ -34,6 +34,7 @@ Two videos a day. Publish slots: **18:00** and **23:00 Europe/Rome** (noon and 5
 Never make a video public without the owner's OK in that session.
 
 ## Owner overrides (dated) — check before step 2
+- **Owner preference (2026-12-30): when something should repeat or run on its own, build it in Zapier** (Zapier MCP is connected; YouTube is connected there for channel OnlyRealThings). Video rendering stays in these Claude runs (it needs this workspace); new automations around it (alerts, digests, comment handling, upload fallback) go to Zapier workflows. Zapier is the upload fallback again from 2026-12-30.
 - **NEW NICHE for every NEW video, both slots (owner, 2026-12-28 ~12:35 Rome): STRANGE & CREEPY TRUE STORIES FROM AROUND THE WORLD.** Replaces the animal-facts topic (23:00) and the everyday-facts topic (18:00) for videos made from now on; the backlog calendar above still runs as scheduled (the owner publishes or keeps those as they are). First new videos: 23:00 on 2026-12-29 (owner, changed 12-29), 18:00 on 2027-01-02.
   - Topic: one real, documented creepy, eerie or bizarre event, place or custom from a specific country (an unsolved mystery, a ghost town, a strange disappearance, a bizarre law or ritual, an eerie natural phenomenon, a historical oddity). Open with the country: "In <country>, …". Folklore and legends are allowed only if the narration says clearly that it is a legend ("locals say", "legend has it"); never present a legend as fact.
   - Accuracy as always: 2–4 reputable sources, hedge the uncertain, no invented numbers, quotes or names.
