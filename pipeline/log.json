@@ -707,5 +707,20 @@
     "title": "What if you put a 1,000 hp engine in your daily car? 🤯 #whatif #shorts",
     "file": "videos/2026-12-30-whatif-1000hp-car.mp4",
     "notes": "Example #2, approved by owner as the format + voice reference (Cartesia Kyle). Topic used: do not repeat."
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "23:00",
+    "status": "private",
+    "published_at": null,
+    "video_id": "y1JNag4iXto",
+    "niche": "whatif",
+    "title": "What if a mosquito was as big as you? 🦟 #whatif #shorts",
+    "file": "videos/2026-12-30-whatif-giant-mosquito.mp4",
+    "hook_score": 51,
+    "title_score": 62,
+    "duration_s": 37.2,
+    "uploaded_via": "zapier",
+    "area": "animals/biology"
   }
 ]
