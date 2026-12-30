@@ -680,5 +680,19 @@
     "uploaded_via": "windsor",
     "hook_score": 40,
     "title_score": 80
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "example",
+    "slug": "whatif-earth-stops",
+    "niche": "whatif",
+    "topic": "What if Earth stopped spinning for two minutes?",
+    "title": "What if Earth stopped spinning for 2 minutes? 🤯 #whatif #shorts",
+    "hook": "What if Earth stopped spinning... for just two minutes?",
+    "duration_s": 41.5,
+    "voice": "openai cedar (gpt-4o-mini-tts, energetic instructions), atempo 1.05",
+    "file": "videos/2026-12-30-whatif-earth-stops.mp4",
+    "status": "example_not_uploaded",
+    "note": "format example made in the owner chat; equator speed ~1,040 mph (465 m/s), 2 min ~34 mi in theory, supersonic winds at the equator (> 343 m/s)"
   }
 ]
