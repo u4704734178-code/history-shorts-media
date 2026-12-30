@@ -657,7 +657,7 @@
   },
   {
     "date": "2026-12-30",
-    "slot": "23:00",
+    "slot": "backlog",
     "slug": "svalbard-no-burials",
     "niche": "world-facts",
     "country": "Norway (Svalbard)",
@@ -668,7 +668,7 @@
     "style": "cinematic (cine.py) + word-by-word captions",
     "voice": "minimax English_expressive_narrator, atempo 1.06",
     "file": "videos/2026-12-30-svalbard-no-burials.mp4",
-    "status": "scheduled",
+    "status": "private",
     "made_by": "owner chat 2026-12-30 (reference style)",
     "sources": [
       "Wikipedia: Longyearbyen (burial ground used until 1950, 44 buried)",
@@ -680,7 +680,8 @@
     "uploaded_via": "windsor",
     "hook_score": 40,
     "title_score": 80,
-    "published_at": "2026-12-30T23:00:00+01:00"
+    "published_at": null,
+    "notes": "2026-12-30 19:55 owner: replace tonight with a WHAT IF; unscheduled, kept private."
   },
   {
     "date": "2026-12-30",
