@@ -668,7 +668,7 @@
     "style": "cinematic (cine.py) + word-by-word captions",
     "voice": "minimax English_expressive_narrator, atempo 1.06",
     "file": "videos/2026-12-30-svalbard-no-burials.mp4",
-    "status": "private",
+    "status": "scheduled",
     "made_by": "owner chat 2026-12-30 (reference style)",
     "sources": [
       "Wikipedia: Longyearbyen (burial ground used until 1950, 44 buried)",
@@ -679,7 +679,8 @@
     "video_id": "NtnjZMcR67g",
     "uploaded_via": "windsor",
     "hook_score": 40,
-    "title_score": 80
+    "title_score": 80,
+    "published_at": "2026-12-30T23:00:00+01:00"
   },
   {
     "date": "2026-12-30",
