@@ -727,8 +727,8 @@
  {
   "date": "2026-12-31",
   "slot": "13:00",
-  "status": "private",
-  "published_at": null,
+  "status": "published",
+  "published_at": "2026-12-31T13:02:00+01:00",
   "video_id": "mFiNxQO2sHI",
   "niche": "whatif",
   "title": "What if you dug a hole through the Earth and jumped in? 🤯 #whatif #shorts",
@@ -740,6 +740,7 @@
   "duration_s": 37.2,
   "area": "earth/physics",
   "upload_note": "Windsor refused (1 upload/day used); Zapier 429 twice ~09:00 Rome, succeeded on retry 09:26 Rome",
-  "uploaded_via": "zapier"
+  "uploaded_via": "zapier",
+  "note": "owner OK \"ok. carica ora\": made public immediately instead of 13:00"
  }
 ]
