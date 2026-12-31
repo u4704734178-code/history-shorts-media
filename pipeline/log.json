@@ -727,9 +727,9 @@
  {
   "date": "2026-12-31",
   "slot": "13:00",
-  "status": "not_uploaded",
+  "status": "private",
   "published_at": null,
-  "video_id": null,
+  "video_id": "mFiNxQO2sHI",
   "niche": "whatif",
   "title": "What if you dug a hole through the Earth and jumped in? 🤯 #whatif #shorts",
   "topic": "What if you dug a hole through the Earth and jumped in? Kola Superdeep Borehole 12,262 m (~0.19% of the way to the centre, Earth radius 6,371 km); ESRF 2013: ~6,000 C at the inner-core boundary, as hot as the Sun's surface; gravity tunnel with the air pumped out: top speed over 8 km/s in the middle, ~38 min (realistic density, Klotz 2015 Am. J. Phys. via Live Science) to ~42 min (uniform) to the other side; without friction you oscillate forever; in a uniform Earth any straight tunnel takes the same ~42 min (gravity train).",
@@ -739,6 +739,7 @@
   "title_score": 66,
   "duration_s": 37.2,
   "area": "earth/physics",
-  "upload_note": "Windsor refused (1 upload/day used); Zapier youtube_upload_video returned 429 Too Many Requests twice (09:00 Rome)"
+  "upload_note": "Windsor refused (1 upload/day used); Zapier 429 twice ~09:00 Rome, succeeded on retry 09:26 Rome",
+  "uploaded_via": "zapier"
  }
 ]
