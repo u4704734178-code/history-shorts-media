@@ -777,12 +777,13 @@
     "hook_score": 45,
     "title_score": 62,
     "length_s": 38.8,
-    "status": "private",
-    "published_at": null,
+    "status": "scheduled",
+    "published_at": "2027-01-01T13:00:00+01:00",
     "video_id": "5SYrhgZYCW8",
     "uploaded_via": "zapier",
     "upload_note": "Windsor refused (1 upload/day used); Zapier 429 once, succeeded on retry ~2 min later",
     "file": "videos/2027-01-01-whatif-moon-gone.mp4",
-    "format": "Kyle voice tightened 0.22/0.10/1.10 ('Then the oceans', 'And the long game?', 'How much?' cut); 13 scenes cut on words: Moon poofs into dust + dashed outline over night shore with a stargazer, moonlight meter 100%->0% as the landscape dims, Earth with tidal bulge pulled toward the Moon, Moon vs Sun pull bars (~1/2), beach cutaway with high/low tide marks shrinking to ~1/3 + sand cracks + shake, 4 colour-coded cards (beaches/reefs/tide pools/coastlines), Earth tilt 23.5 deg steady with orbiting Moon, Moon fades + axis wobble grows + millions-of-years bar + WOBBLE!, two scientists 'A LOT!' vs 'NOT MUCH!' (still debated, no number), TWIST with Moon drifting away, laser pulses Earth dome <-> Apollo mirror + 3.8 cm counter, fingernail vs ruler, ending pills MOONLIGHT / THE TIDES"
+    "format": "Kyle voice tightened 0.22/0.10/1.10 ('Then the oceans', 'And the long game?', 'How much?' cut); 13 scenes cut on words: Moon poofs into dust + dashed outline over night shore with a stargazer, moonlight meter 100%->0% as the landscape dims, Earth with tidal bulge pulled toward the Moon, Moon vs Sun pull bars (~1/2), beach cutaway with high/low tide marks shrinking to ~1/3 + sand cracks + shake, 4 colour-coded cards (beaches/reefs/tide pools/coastlines), Earth tilt 23.5 deg steady with orbiting Moon, Moon fades + axis wobble grows + millions-of-years bar + WOBBLE!, two scientists 'A LOT!' vs 'NOT MUCH!' (still debated, no number), TWIST with Moon drifting away, laser pulses Earth dome <-> Apollo mirror + 3.8 cm counter, fingernail vs ruler, ending pills MOONLIGHT / THE TIDES",
+    "note": "owner OK ~12:30 Rome; scheduled via Windsor update_video_details"
   }
 ]
