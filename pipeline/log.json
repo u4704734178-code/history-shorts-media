@@ -799,11 +799,12 @@
   "hook_score": 46,
   "title_score": 44,
   "length_s": 37.3,
-  "status": "private",
-  "published_at": null,
+  "status": "scheduled",
+  "published_at": "2027-01-01T23:00:00+01:00",
   "video_id": "Ct4Ps8jpXRI",
   "uploaded_via": "windsor",
   "file": "videos/2027-01-01-whatif-penny-drop.mp4",
-  "format": "Kyle voice one take tightened 0.22/0.10/1.10 (36.8 s); 13 scenes cut on words: dusk skyline + stepped Art Deco tower with a penny dropped from the deck, street with pedestrians + warning sign DEADLY?, ruler + 1,000 FT+ counter, no-air speedometer to ~200 MPH (flash+shake), penny face-on -> edge-on in moving air '2.5 g' 'THIN & FLAT', force arrows air vs gravity BALANCED!, penny fluttering down beside scrolling windows + leaf, speedometer falls 200 -> ~25 MPH (estimates vary), physicist head with penny bouncing off forehead FLICK! + crossed-out bullet, TWIST pen vs penny, pen diving like a dart with streaks ~200 MPH? rough estimate + sidewalk crack/shake, red no-sign DROP NOTHING!, ending pills YES / NO"
+  "format": "Kyle voice one take tightened 0.22/0.10/1.10 (36.8 s); 13 scenes cut on words: dusk skyline + stepped Art Deco tower with a penny dropped from the deck, street with pedestrians + warning sign DEADLY?, ruler + 1,000 FT+ counter, no-air speedometer to ~200 MPH (flash+shake), penny face-on -> edge-on in moving air '2.5 g' 'THIN & FLAT', force arrows air vs gravity BALANCED!, penny fluttering down beside scrolling windows + leaf, speedometer falls 200 -> ~25 MPH (estimates vary), physicist head with penny bouncing off forehead FLICK! + crossed-out bullet, TWIST pen vs penny, pen diving like a dart with streaks ~200 MPH? rough estimate + sidewalk crack/shake, red no-sign DROP NOTHING!, ending pills YES / NO",
+  "note": "owner OK ~19:50 Rome; scheduled via Windsor update_video_details"
  }
 ]
